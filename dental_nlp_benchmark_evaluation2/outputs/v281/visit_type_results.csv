@@ -1,0 +1,16 @@
+fold,variant,method,accuracy,micro_f1,macro_f1,test_supported_macro_f1,seen_records,test_records,coverage,seen_accuracy
+1,alias_aware,majority,0.5,0.5,0.07407407407407407,0.3333333333333333,2000,4000,0.5,1.0
+1,alias_aware,logistic,0.428,0.428,0.1024904214559387,0.46120689655172414,2000,4000,0.5,0.856
+1,alias_aware,svm,0.4985,0.4985,0.11094419406888109,0.4992488733099649,2000,4000,0.5,0.997
+2,alias_aware,majority,0.0,0.0,0.0,0.0,0,4000,0.0,
+2,alias_aware,logistic,0.0,0.0,0.0,0.0,0,4000,0.0,
+2,alias_aware,svm,0.0,0.0,0.0,0.0,0,4000,0.0,
+3,alias_aware,majority,0.0,0.0,0.0,0.0,0,4000,0.0,
+3,alias_aware,logistic,0.0,0.0,0.0,0.0,0,4000,0.0,
+3,alias_aware,svm,0.0,0.0,0.0,0.0,0,4000,0.0,
+4,alias_aware,majority,0.5,0.5,0.07407407407407407,0.3333333333333333,2000,4000,0.5,1.0
+4,alias_aware,logistic,0.41,0.41,0.10012210012210013,0.45054945054945056,2000,4000,0.5,0.82
+4,alias_aware,svm,0.4815,0.4815,0.10901681100356597,0.4905756495160469,2000,4000,0.5,0.963
+5,alias_aware,majority,0.0,0.0,0.0,0.0,0,4000,0.0,
+5,alias_aware,logistic,0.0,0.0,0.0,0.0,0,4000,0.0,
+5,alias_aware,svm,0.0,0.0,0.0,0.0,0,4000,0.0,

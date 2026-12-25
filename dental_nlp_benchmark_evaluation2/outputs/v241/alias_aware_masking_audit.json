@@ -1,0 +1,31 @@
+{
+  "milestone": "v2.4.1",
+  "execution_completed": true,
+  "records_processed": 20000,
+  "changed_records": 4000,
+  "unchanged_records": 16000,
+  "additional_aliases": [
+    "Adult prophylaxis",
+    "Child prophylaxis",
+    "Topical fluoride"
+  ],
+  "replacement_counts": {
+    "Adult prophylaxis": 2000,
+    "Child prophylaxis": 2000,
+    "Topical fluoride": 2000
+  },
+  "total_additional_replacements": 6000,
+  "residual_target_aliases": 0,
+  "masking_scope": "global",
+  "masking_placeholder": "[MASK]",
+  "family_conditioned": false,
+  "record_target_labels_used": false,
+  "post_hoc_alias_selection": true,
+  "original_dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "previous_masked_sha256": "82a678a40d282a3e6a551dccd3f3d7d81d635dbaad4881652ee2b99f00609240",
+  "alias_aware_masked_sha256": "66aed20271c9a8f87d24f71a4e7d3a60323334e94ecfbe81bc7f4b58c97f8575",
+  "original_dataset_modified": false,
+  "previous_masked_dataset_modified": false,
+  "comprehensive_leakage_elimination": false,
+  "independent_verification_pending": true
+}

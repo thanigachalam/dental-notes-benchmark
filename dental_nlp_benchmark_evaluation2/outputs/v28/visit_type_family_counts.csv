@@ -1,0 +1,11 @@
+family,visit_type,records
+P_EMERG_ABSCESS,emergency,2000
+P_ENDO_CONSULT,endo_consult,2000
+P_HYGIENE_RECALL,recall,2000
+P_IMPLANT_FU,implant_followup,2000
+P_ORALSURG_EXT,oral_surgery,2000
+P_PED_RECALL,pediatric_recall,2000
+P_PED_TRAUMA,emergency,2000
+P_PERIO_MAINT,perio_maintenance,2000
+P_PROSTHO_CROWN,prosthodontic_restoration,2000
+P_RESTORATIVE_CARIES,restorative,2000

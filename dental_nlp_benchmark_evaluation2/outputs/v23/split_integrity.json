@@ -1,0 +1,142 @@
+{
+  "passed": true,
+  "folds": [
+    {
+      "fold": 1,
+      "counts": {
+        "train": 12000,
+        "validation": 4000,
+        "test": 4000
+      },
+      "families": {
+        "train": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ],
+        "test": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ]
+      },
+      "manifest_sha256": "18218c940150f71a246294ba22d545b726c8700032dc2da0df410174b22dbb19"
+    },
+    {
+      "fold": 2,
+      "counts": {
+        "train": 12000,
+        "validation": 4000,
+        "test": 4000
+      },
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "test": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ]
+      },
+      "manifest_sha256": "edbba16898f58526000039e327d44a132ce3e22ac277e7acb89c938045114c14"
+    },
+    {
+      "fold": 3,
+      "counts": {
+        "train": 12000,
+        "validation": 4000,
+        "test": 4000
+      },
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "test": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ]
+      },
+      "manifest_sha256": "437f41a4f38d705e75e04a958b4f699c1e31cd81c6690f2d21b7d53271c7c839"
+    },
+    {
+      "fold": 4,
+      "counts": {
+        "train": 12000,
+        "validation": 4000,
+        "test": 4000
+      },
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "validation": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "test": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ]
+      },
+      "manifest_sha256": "05af3c0abcb141ee0226e881e737f1294c8433fb31066c1dce969b8e76df6b7e"
+    },
+    {
+      "fold": 5,
+      "counts": {
+        "train": 12000,
+        "validation": 4000,
+        "test": 4000
+      },
+      "families": {
+        "train": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "validation": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ],
+        "test": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ]
+      },
+      "manifest_sha256": "e6a7f3a1c2196b0bc54bb5fd816e1a672688406e5810c062b38029083e9466b0"
+    }
+  ],
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "scope": "Record, prompt and family allocation only; text duplication audit pending"
+}

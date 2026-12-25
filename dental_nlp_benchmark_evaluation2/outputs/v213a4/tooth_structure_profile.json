@@ -1,0 +1,427 @@
+{
+  "records": 20000,
+  "tooth_annotations": 21605,
+  "scenario_families": {
+    "P_PED_TRAUMA": 2000,
+    "P_IMPLANT_FU": 2000,
+    "P_PED_RECALL": 2000,
+    "P_ORALSURG_EXT": 2000,
+    "P_HYGIENE_RECALL": 2000,
+    "P_PROSTHO_CROWN": 2000,
+    "P_RESTORATIVE_CARIES": 2000,
+    "P_PERIO_MAINT": 2000,
+    "P_EMERG_ABSCESS": 2000,
+    "P_ENDO_CONSULT": 2000
+  },
+  "tooth_identifier_distribution": {
+    "10": 691,
+    "30": 3220,
+    "9": 1046,
+    "19": 3260,
+    "1": 360,
+    "8": 961,
+    "28": 501,
+    "14": 2927,
+    "12": 707,
+    "13": 196,
+    "3": 2966,
+    "A": 162,
+    "5": 700,
+    "B": 163,
+    "K": 167,
+    "I": 152,
+    "32": 327,
+    "16": 329,
+    "T": 188,
+    "17": 297,
+    "L": 167,
+    "21": 484,
+    "29": 201,
+    "7": 685,
+    "S": 183,
+    "J": 153,
+    "4": 199,
+    "20": 213
+  },
+  "surface_distribution": {
+    "facial": 2713,
+    "implant_site": 2000,
+    "O": 6866,
+    "root": 1549,
+    "D": 3595,
+    "full_coverage": 2000,
+    "B": 3536,
+    "M": 3092,
+    "L": 1400,
+    "C": 656
+  },
+  "age_group_distribution": {
+    "child": 3029,
+    "older_adult": 7059,
+    "adolescent": 2923,
+    "adult": 6989
+  },
+  "tooth_field_presence": {
+    "tooth_number": 21605,
+    "surfaces": 21605,
+    "findings": 21605,
+    "prior_restorations": 21605,
+    "procedures_here": 21605
+  },
+  "procedure_link_types": {
+    "list": 21605
+  },
+  "age_tooth_distribution": [
+    {
+      "age_group": "adolescent",
+      "tooth_number": "1",
+      "count": 98
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "10",
+      "count": 341
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "12",
+      "count": 74
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "13",
+      "count": 65
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "14",
+      "count": 235
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "16",
+      "count": 103
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "17",
+      "count": 92
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "19",
+      "count": 328
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "20",
+      "count": 70
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "29",
+      "count": 55
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "3",
+      "count": 216
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "30",
+      "count": 348
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "32",
+      "count": 133
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "4",
+      "count": 68
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "5",
+      "count": 67
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "7",
+      "count": 332
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "8",
+      "count": 304
+    },
+    {
+      "age_group": "adolescent",
+      "tooth_number": "9",
+      "count": 342
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "1",
+      "count": 119
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "12",
+      "count": 314
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "13",
+      "count": 55
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "14",
+      "count": 1277
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "16",
+      "count": 116
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "17",
+      "count": 97
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "19",
+      "count": 1402
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "20",
+      "count": 69
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "21",
+      "count": 227
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "28",
+      "count": 258
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "29",
+      "count": 69
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "3",
+      "count": 1260
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "30",
+      "count": 1331
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "32",
+      "count": 103
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "4",
+      "count": 78
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "5",
+      "count": 321
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "8",
+      "count": 165
+    },
+    {
+      "age_group": "adult",
+      "tooth_number": "9",
+      "count": 181
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "10",
+      "count": 350
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "14",
+      "count": 173
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "19",
+      "count": 173
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "3",
+      "count": 163
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "30",
+      "count": 156
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "7",
+      "count": 353
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "8",
+      "count": 337
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "9",
+      "count": 354
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "A",
+      "count": 162
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "B",
+      "count": 163
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "I",
+      "count": 152
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "J",
+      "count": 153
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "K",
+      "count": 167
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "L",
+      "count": 167
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "S",
+      "count": 183
+    },
+    {
+      "age_group": "child",
+      "tooth_number": "T",
+      "count": 188
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "1",
+      "count": 143
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "12",
+      "count": 319
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "13",
+      "count": 76
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "14",
+      "count": 1242
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "16",
+      "count": 110
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "17",
+      "count": 108
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "19",
+      "count": 1357
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "20",
+      "count": 74
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "21",
+      "count": 257
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "28",
+      "count": 243
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "29",
+      "count": 77
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "3",
+      "count": 1327
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "30",
+      "count": 1385
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "32",
+      "count": 91
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "4",
+      "count": 53
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "5",
+      "count": 312
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "8",
+      "count": 155
+    },
+    {
+      "age_group": "older_adult",
+      "tooth_number": "9",
+      "count": 169
+    }
+  ],
+  "dataset_modified": false
+}

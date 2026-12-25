@@ -1,0 +1,40 @@
+field,value,occurrences
+medications,"""Acetaminophen""",5002
+medications,"""Ibuprofen""",4963
+medications,"""Amoxicillin""",3499
+medications,"""Chlorhexidine rinse""",3387
+medications,"""Metformin""",2548
+medications,"""Lisinopril""",2483
+medications,"""4% articaine with 1:100,000 epinephrine (local anesthetic)""",2043
+medications,"""2% lidocaine with 1:100,000 epinephrine (local anesthetic)""",1986
+medications,"""3% mepivacaine plain (local anesthetic)""",1971
+allergies,"""codeine (nausea)""",5078
+allergies,"""penicillin (rash)""",5037
+allergies,"""latex (itching)""",4916
+risk_factors,"""smoker""",2697
+risk_factors,"""bruxism""",2063
+risk_factors,"""delayed_dental_care""",1981
+risk_factors,"""high_caries_risk""",1626
+risk_factors,"""history_of_large_restorations""",1407
+risk_factors,"""frequent_snacking""",1073
+risk_factors,"""sports_injury_history""",1023
+risk_factors,"""mild_plaque_accumulation""",991
+risk_factors,"""history_of_periodontitis""",984
+risk_factors,"""fair_oral_hygiene""",756
+risk_factors,"""poor_sleep_due_to_pain""",683
+risk_factors,"""anxiety""",673
+risk_factors,"""inconsistent_brushing""",671
+risk_factors,"""poor_access_to_care""",643
+risk_factors,"""diabetes_type_2""",418
+risk_factors,"""plaque_accumulation""",410
+risk_factors,"""xerostomia""",385
+risk_factors,"""history_of_periodontal_treatment""",379
+sdoh_factors,"""financial_constraints""",3017
+sdoh_factors,"""transportation_barrier""",1967
+sdoh_factors,"""language_barrier""",471
+sdoh_factors,"""limited_dental_access_history""",463
+llm_summary_risk_flags,"""used_corrective_retry""",4120
+llm_summary_risk_flags,"""deterministic_required_fact_repair""",2209
+llm_summary_risk_flags,"""soft_validation_warning:percussion_not_mentioned""",205
+llm_summary_risk_flags,"""soft_validation_warning:imaging_or_radiograph_not_mentioned""",117
+llm_summary_risk_flags,"""soft_validation_warning:medication_or_anesthesia_not_mentioned""",4

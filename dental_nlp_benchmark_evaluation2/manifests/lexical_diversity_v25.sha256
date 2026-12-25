@@ -1,0 +1,3 @@
+1b659d60f745fcaa620fb6ee966ab8c574805664ef28869594a6555130072d16  outputs/v25/lexical_summary.json
+0e44816f8cf49b5f500dce607c6f0377cf3a37c2dd69c2305ce3b771de88582c  outputs/v25/lexical_diversity.csv
+f63485793d680e8df8e738f6eba7aa759b378b02f6e4465b8fe04edefdeae9c6  scripts/08_lexical_diversity.py

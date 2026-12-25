@@ -1,0 +1,29 @@
+{
+  "milestone": "v2.14D.2",
+  "approved": true,
+  "approved_at_utc": "2026-12-10T05:44:46.040753+00:00",
+  "configuration_sha256": "8b53cec6438c74724d0b7f473c0424cbe5d6b16205ee79f8eabb9f43ad7d80ec",
+  "experiment_plan_sha256": "2b0a7bfd288df5b5a42aaa990e42c9898095a64058efd17d8c2b1bca9e1b0c22",
+  "training_script_sha256": "c8b3060042f66904f2c5527708b97897ad4c5ec131977746dfd1d1d23ab7770b",
+  "loader_sha256": "e61659e9d5e8b80d7922463cbd764a71ef6cb9123f694b0b87ab6a3d1bc8553f",
+  "metrics_sha256": "46e7cc1ed8720a686137015b9c7db86ba8d355dbb5417b680f8ce6c7e1440d90",
+  "manager_sha256": "c5b7be2189c026be7df44516ab22d74625fb7602a7baa2bc66ccc8a9ed955d73",
+  "pilot_audit_sha256": "0d46741e3341c26dc31d625c8725bf82531dc8b41e9089883d382cb6bf3d992e",
+  "verified_manifests": {
+    "manifests/family_disjoint_v23.sha256": "1cd0dff0b08efe25493e662cb97d39245b88cdf665a406ec1ee5690d406d3ef5",
+    "manifests/alias_aware_masking_v241.sha256": "5141e9dc2538df37e08537538331ec8a8da31d93ab64dba4d0a9b00772d54589",
+    "manifests/clinicalbert_environment_v214b.sha256": "040468d9239573e2b56c2e9b6a664ddc8878fd56d695683c824fb28c4a6dabae",
+    "manifests/clinicalbert_pipeline_v214c_preliminary.sha256": "645d1acb4a23b6ab7f1033836db69f1963c8d6770dd884df1e283390725e139c",
+    "manifests/clinicalbert_training_v214c.sha256": "ed2e31e266fa8370732288700f328a24ea4e6bdb17914e874122c16d976e9302",
+    "manifests/clinicalbert_pilot_v214d.sha256": "61826db768811c1acdacc27395104dd296e9b141a3328a1b5d2ca5f978c2c7b6"
+  },
+  "pilot_runs_approved_for_reuse": 4,
+  "remaining_training_runs": 56,
+  "planned_total_training_runs": 60,
+  "planned_test_evaluations": 240000,
+  "configuration_changed_after_pilot": false,
+  "test_evaluations_before_approval": 0,
+  "selection_policy": "validation_only",
+  "gpu_bitwise_determinism_guaranteed": false,
+  "passed": true
+}

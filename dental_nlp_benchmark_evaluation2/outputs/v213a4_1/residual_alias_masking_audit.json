@@ -1,0 +1,44 @@
+{
+  "milestone": "v2.13A.4.1",
+  "execution_completed": true,
+  "records_checked": 20000,
+  "aliases_checked": 3,
+  "original_dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "masked_dataset_sha256": "82a678a40d282a3e6a551dccd3f3d7d81d635dbaad4881652ee2b99f00609240",
+  "original_records_with_aliases": 4000,
+  "masked_records_with_residual_aliases": 4000,
+  "residual_alias_record_percent": 20.0,
+  "alias_results": [
+    {
+      "alias": "Adult prophylaxis",
+      "procedure_code": "PROC_PROPHY",
+      "original_records": 2000,
+      "masked_records": 2000,
+      "original_occurrences": 2000,
+      "masked_occurrences": 2000,
+      "net_occurrence_reduction_percent": 0.0
+    },
+    {
+      "alias": "Child prophylaxis",
+      "procedure_code": "PROC_PROPHY",
+      "original_records": 2000,
+      "masked_records": 2000,
+      "original_occurrences": 2000,
+      "masked_occurrences": 2000,
+      "net_occurrence_reduction_percent": 0.0
+    },
+    {
+      "alias": "Topical fluoride",
+      "procedure_code": "PROC_FLUORIDE",
+      "original_records": 4000,
+      "masked_records": 2000,
+      "original_occurrences": 4000,
+      "masked_occurrences": 2000,
+      "net_occurrence_reduction_percent": 50.0
+    }
+  ],
+  "comprehensive_leakage_audit": false,
+  "original_dataset_modified": false,
+  "masked_dataset_modified": false,
+  "benchmark_predictions_modified": false
+}

@@ -1,0 +1,4 @@
+family,procedure_code,generator_alias,annotations,narrative_recovered,remaining_unmatched,recovery_percent,concise_alias_match,expanded_alias_match
+P_HYGIENE_RECALL,PROC_FLUORIDE,Topical fluoride,2000,2000,0,100.0,2000,1786
+P_HYGIENE_RECALL,PROC_PROPHY,Adult prophylaxis,2000,2000,0,100.0,2000,1865
+P_PED_RECALL,PROC_PROPHY,Child prophylaxis,2000,2000,0,100.0,2000,1960

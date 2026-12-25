@@ -1,0 +1,17 @@
+{
+  "milestone": "v2.8.2",
+  "passed": true,
+  "configurations_verified": 15,
+  "per_class_rows_verified": 135,
+  "unique_test_records": 20000,
+  "record_evaluations_reconciled": 60000,
+  "summary_values_verified": 54,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "class_support_independently_verified": true,
+  "training_class_coverage_verified": true,
+  "majority_predictions_verified": true,
+  "prediction_archive_available": false,
+  "models_retrained": false,
+  "clinical_correctness_assessed": false,
+  "scope": "Independent metric reconstruction from archived per-class counts and frozen dataset labels. Individual model predictions were not independently reproduced."
+}

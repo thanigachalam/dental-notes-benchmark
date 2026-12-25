@@ -1,0 +1,10 @@
+variant,method,size,clusters
+alias_aware,exact,1,20000
+alias_aware,normalized,1,20000
+alias_aware,80,1,19884
+alias_aware,80,2,55
+alias_aware,80,3,2
+alias_aware,90,1,19998
+alias_aware,90,2,1
+alias_aware,95,1,19998
+alias_aware,95,2,1

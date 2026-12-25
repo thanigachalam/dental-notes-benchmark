@@ -1,0 +1,5 @@
+field,annotations,input_note_matched,summary_SOAP_matched,llm_summary_note_matched,narrative_supported,narrative_unmatched,summary_SOAP_source_supported_matched,llm_summary_note_source_supported_matched,summary_SOAP_annotation_only_match,llm_summary_note_annotation_only_match,narrative_match_percent,summary_SOAP_annotation_match_percent,summary_SOAP_source_preservation_percent,llm_summary_note_annotation_match_percent,llm_summary_note_source_preservation_percent
+medications,27882,27882,0,27508,27882,0,0,27508,0,0,100.0,0.0,0.0,98.65863280969802,98.65863280969802
+allergies,15031,0,0,0,0,15031,0,0,0,0,0.0,0.0,,0.0,
+risk_factors,18863,15750,135,10210,15750,3113,135,10201,0,9,83.49679266288501,0.7156867942533001,0.8571428571428571,54.12712718019403,64.76825396825397
+sdoh_factors,5918,0,0,0,0,5918,0,0,0,0,0.0,0.0,,0.0,

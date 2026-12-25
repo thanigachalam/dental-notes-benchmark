@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "scope": "Classical baselines only; transformer and manuscript-wide checks pending",
+  "results": [
+    {
+      "task": "diagnosis",
+      "split": "Published",
+      "model": "Rule-based",
+      "macro_f1": 0.91763,
+      "archived": 0.91763,
+      "match": true
+    },
+    {
+      "task": "diagnosis",
+      "split": "Published",
+      "model": "TF-IDF",
+      "macro_f1": 0.99893,
+      "archived": 0.99893,
+      "match": true
+    },
+    {
+      "task": "procedure",
+      "split": "Published",
+      "model": "Rule-based",
+      "macro_f1": 0.95842,
+      "archived": 0.95842,
+      "match": true
+    },
+    {
+      "task": "procedure",
+      "split": "Published",
+      "model": "TF-IDF",
+      "macro_f1": 1.0,
+      "archived": 1.0,
+      "match": true
+    },
+    {
+      "task": "diagnosis",
+      "split": "Prompt-ID-disjoint",
+      "model": "Rule-based",
+      "macro_f1": 0.8894,
+      "archived": 0.8894,
+      "match": true
+    },
+    {
+      "task": "diagnosis",
+      "split": "Prompt-ID-disjoint",
+      "model": "TF-IDF",
+      "macro_f1": 0.95741,
+      "archived": 0.95741,
+      "match": true
+    },
+    {
+      "task": "procedure",
+      "split": "Prompt-ID-disjoint",
+      "model": "Rule-based",
+      "macro_f1": 0.86784,
+      "archived": 0.86784,
+      "match": true
+    },
+    {
+      "task": "procedure",
+      "split": "Prompt-ID-disjoint",
+      "model": "TF-IDF",
+      "macro_f1": 0.90323,
+      "archived": 0.90323,
+      "match": true
+    }
+  ]
+}

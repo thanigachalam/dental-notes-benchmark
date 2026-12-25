@@ -1,0 +1,57 @@
+
+# Local development environments
+.venv/
+.venv_*/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.bak
+.DS_Store
+
+# Private clinical review materials
+/clinical_review_v211/
+/clinical_review_v211_simplified/
+/outputs/v211*/
+
+# Execution logs and models
+/logs/
+/models/
+*.log
+
+# Private and per-record research evidence
+*_PRIVATE*
+/outputs/**/*.jsonl
+/outputs/**/*.jsonl.gz
+/outputs/**/*.npz
+
+# Intermediate experiments and backups
+/outputs/*_pilot/
+/outputs/*_backup/
+
+# Individual ClinicalBERT experiment archives
+/outputs/v214d/runs/
+
+# Additional files held for public-content review
+/outputs/v214a/ec2_environment_inventory.txt
+/outputs/v213a1/base_repaired_content_changes.csv
+/outputs/v2103/rouge_recomputation_details.csv
+/outputs/v210c1/rouge_recomputation_details.csv
+/outputs/v213a6/evidence_inventory.json
+/outputs/v213b/local_evidence_closure.json
+
+
+# Private clinical and internal research manifests
+/manifests/clinical_sampling_v211bc.sha256
+/manifests/clinical_workbook_simplified_v211g1.sha256
+/manifests/previous_review_exclusion_v211a.sha256
+/manifests/local_evidence_v213b.sha256
+/manifests/ec2_preflight_v214a.sha256
+/manifests/environment_v211.txt
+
+
+# Private clinical review workbook workflow
+/scripts/19_clinical_workbook_generator.py
+/scripts/19b_clinical_workbook_generator_simplified.py
+/scripts/20_clinical_package_validation.py
+/scripts/20b_validate_simplified_workbooks.py
+

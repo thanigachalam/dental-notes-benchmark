@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "records": 20000,
+  "classes": [
+    "emergency",
+    "endo_consult",
+    "implant_followup",
+    "oral_surgery",
+    "pediatric_recall",
+    "perio_maintenance",
+    "prosthodontic_restoration",
+    "recall",
+    "restorative"
+  ],
+  "test_seen_records": 4000,
+  "test_records": 20000,
+  "test_seen_fraction": 0.2,
+  "decision": "baseline evaluation feasible with explicit unseen-class reporting",
+  "scope": "coverage only; no model performance"
+}

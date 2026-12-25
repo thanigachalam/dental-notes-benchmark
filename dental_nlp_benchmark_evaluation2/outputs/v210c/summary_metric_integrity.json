@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "configurations_verified": 80,
+  "family_configurations_verified": 160,
+  "record_evaluations": 320000,
+  "unique_candidate_configurations": 160000,
+  "pilot_records_reconciled": 1600,
+  "prediction_sha256": "7a6097d4422389f5b658dc8b2697af8de8a0b9b59daf6d41b6a761e19c5d4383",
+  "metric_scope": "Archive aggregation, F1 arithmetic, candidate pairing and test membership; raw ROUGE overlap recomputation pending."
+}

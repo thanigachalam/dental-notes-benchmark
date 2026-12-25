@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "records": 20000,
+  "generator_sha256": "884333e2b763a62641d7f6fa62650d276fe04892993fb84e5bb8dcea39cd64df",
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "generator_definitions": [
+    "P_RESTORATIVE_CARIES",
+    "P_PERIO_MAINT",
+    "P_ENDO_CONSULT",
+    "P_PED_TRAUMA",
+    "P_PED_RECALL",
+    "P_IMPLANT_FU",
+    "P_ORALSURG_EXT",
+    "P_PROSTHO_CROWN",
+    "P_EMERG_ABSCESS",
+    "P_HYGIENE_RECALL"
+  ],
+  "prompt_count": 120,
+  "scope": "Static generator definitions and dataset prefix agreement; not execution-level provenance"
+}

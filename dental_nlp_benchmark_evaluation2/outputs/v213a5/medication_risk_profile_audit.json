@@ -1,0 +1,97 @@
+{
+  "milestone": "v2.13A.5.1",
+  "execution_completed": true,
+  "records_profiled": 20000,
+  "scenario_families": 10,
+  "fields_profiled": [
+    "medications",
+    "allergies",
+    "risk_factors",
+    "sdoh_factors",
+    "llm_summary_risk_flags"
+  ],
+  "field_types": {
+    "medications": {
+      "list": 20000
+    },
+    "allergies": {
+      "list": 20000
+    },
+    "risk_factors": {
+      "list": 20000
+    },
+    "sdoh_factors": {
+      "list": 20000
+    },
+    "llm_summary_risk_flags": {
+      "list": 20000
+    }
+  },
+  "field_presence": {
+    "medications": {
+      "populated": 18536,
+      "empty": 1464
+    },
+    "allergies": {
+      "populated": 15031,
+      "empty": 4969
+    },
+    "risk_factors": {
+      "empty": 7069,
+      "populated": 12931
+    },
+    "sdoh_factors": {
+      "empty": 14082,
+      "populated": 5918
+    },
+    "llm_summary_risk_flags": {
+      "empty": 15811,
+      "populated": 4189
+    }
+  },
+  "list_item_types": {
+    "medications": {
+      "str": 27882
+    },
+    "allergies": {
+      "str": 15031
+    },
+    "risk_factors": {
+      "str": 18863
+    },
+    "sdoh_factors": {
+      "str": 5918
+    },
+    "llm_summary_risk_flags": {
+      "str": 6655
+    }
+  },
+  "distinct_observed_values": {
+    "medications": 9,
+    "allergies": 3,
+    "risk_factors": 18,
+    "sdoh_factors": 4,
+    "llm_summary_risk_flags": 5
+  },
+  "base_repaired_fields_compared": [
+    "medications",
+    "allergies",
+    "risk_factors",
+    "sdoh_factors"
+  ],
+  "base_repaired_comparisons": 80000,
+  "base_repaired_field_changes": {
+    "medications": 0,
+    "allergies": 0,
+    "risk_factors": 0,
+    "sdoh_factors": 0
+  },
+  "records_with_core_field_changes": 0,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "base_dataset_sha256": "6e7b2afb7a0f96161fdda5e50d9b7d09ec0eeb14dca9de7dc7afcdf496724a6f",
+  "clinical_correctness_assessed": false,
+  "medication_safety_assessed": false,
+  "clinical_review_results_used": false,
+  "dataset_modified": false,
+  "independent_verification_pending": true
+}

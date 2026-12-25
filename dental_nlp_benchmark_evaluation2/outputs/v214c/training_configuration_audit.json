@@ -1,0 +1,16 @@
+{
+  "milestone": "v2.14C.1",
+  "configuration_sha256": "8b53cec6438c74724d0b7f473c0424cbe5d6b16205ee79f8eabb9f43ad7d80ec",
+  "planned_runs": 60,
+  "pilot_runs": 4,
+  "folds": 5,
+  "tasks": 2,
+  "variants": 2,
+  "seeds": 3,
+  "planned_test_evaluations": 240000,
+  "max_length": 256,
+  "truncation_at_max_length": 0,
+  "training_performed": false,
+  "configuration_status": "pilot_candidate",
+  "passed": true
+}

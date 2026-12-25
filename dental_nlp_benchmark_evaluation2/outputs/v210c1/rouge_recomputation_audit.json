@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "archive_sha256": "7a6097d4422389f5b658dc8b2697af8de8a0b9b59daf6d41b6a761e19c5d4383",
+  "archive_records_scanned": 320000,
+  "family_configurations_verified": 160,
+  "sample_per_family_configuration": 10,
+  "selection_seed": 2026,
+  "sampled_evaluations": 1600,
+  "unique_sampled_note_ids": 100,
+  "metric_values_recomputed": 14400,
+  "metric_mismatches": 0,
+  "maximum_absolute_difference": 0.0,
+  "scope": "Deterministic stratified raw ROUGE recomputation using the original scoring library and frozen references; not exhaustive metric recomputation or clinical validation."
+}

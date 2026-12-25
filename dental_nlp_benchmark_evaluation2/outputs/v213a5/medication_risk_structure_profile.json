@@ -1,0 +1,391 @@
+{
+  "milestone": "v2.13A.5_profile",
+  "records_profiled": 20000,
+  "field_types": {
+    "medications": {
+      "list": 20000
+    },
+    "allergies": {
+      "list": 20000
+    },
+    "risk_factors": {
+      "list": 20000
+    },
+    "sdoh_factors": {
+      "list": 20000
+    },
+    "llm_summary_risk_flags": {
+      "list": 20000
+    }
+  },
+  "field_presence": {
+    "medications": {
+      "populated": 18536,
+      "empty": 1464
+    },
+    "allergies": {
+      "populated": 15031,
+      "empty": 4969
+    },
+    "risk_factors": {
+      "empty": 7069,
+      "populated": 12931
+    },
+    "sdoh_factors": {
+      "empty": 14082,
+      "populated": 5918
+    },
+    "llm_summary_risk_flags": {
+      "empty": 15811,
+      "populated": 4189
+    }
+  },
+  "field_value_distribution": {
+    "medications": {
+      "\"Acetaminophen\"": 5002,
+      "\"Ibuprofen\"": 4963,
+      "\"Amoxicillin\"": 3499,
+      "\"Chlorhexidine rinse\"": 3387,
+      "\"Metformin\"": 2548,
+      "\"Lisinopril\"": 2483,
+      "\"4% articaine with 1:100,000 epinephrine (local anesthetic)\"": 2043,
+      "\"2% lidocaine with 1:100,000 epinephrine (local anesthetic)\"": 1986,
+      "\"3% mepivacaine plain (local anesthetic)\"": 1971
+    },
+    "allergies": {
+      "\"codeine (nausea)\"": 5078,
+      "\"penicillin (rash)\"": 5037,
+      "\"latex (itching)\"": 4916
+    },
+    "risk_factors": {
+      "\"smoker\"": 2697,
+      "\"bruxism\"": 2063,
+      "\"delayed_dental_care\"": 1981,
+      "\"high_caries_risk\"": 1626,
+      "\"history_of_large_restorations\"": 1407,
+      "\"frequent_snacking\"": 1073,
+      "\"sports_injury_history\"": 1023,
+      "\"mild_plaque_accumulation\"": 991,
+      "\"history_of_periodontitis\"": 984,
+      "\"fair_oral_hygiene\"": 756,
+      "\"poor_sleep_due_to_pain\"": 683,
+      "\"anxiety\"": 673,
+      "\"inconsistent_brushing\"": 671,
+      "\"poor_access_to_care\"": 643,
+      "\"diabetes_type_2\"": 418,
+      "\"plaque_accumulation\"": 410,
+      "\"xerostomia\"": 385,
+      "\"history_of_periodontal_treatment\"": 379
+    },
+    "sdoh_factors": {
+      "\"financial_constraints\"": 3017,
+      "\"transportation_barrier\"": 1967,
+      "\"language_barrier\"": 471,
+      "\"limited_dental_access_history\"": 463
+    },
+    "llm_summary_risk_flags": {
+      "\"used_corrective_retry\"": 4120,
+      "\"deterministic_required_fact_repair\"": 2209,
+      "\"soft_validation_warning:percussion_not_mentioned\"": 205,
+      "\"soft_validation_warning:imaging_or_radiograph_not_mentioned\"": 117,
+      "\"soft_validation_warning:medication_or_anesthesia_not_mentioned\"": 4
+    }
+  },
+  "family_presence": [
+    {
+      "family": "P_EMERG_ABSCESS",
+      "field": "allergies",
+      "populated": 1519,
+      "empty": 481
+    },
+    {
+      "family": "P_EMERG_ABSCESS",
+      "field": "llm_summary_risk_flags",
+      "populated": 522,
+      "empty": 1478
+    },
+    {
+      "family": "P_EMERG_ABSCESS",
+      "field": "medications",
+      "populated": 1886,
+      "empty": 114
+    },
+    {
+      "family": "P_EMERG_ABSCESS",
+      "field": "risk_factors",
+      "populated": 1319,
+      "empty": 681
+    },
+    {
+      "family": "P_EMERG_ABSCESS",
+      "field": "sdoh_factors",
+      "empty": 1009,
+      "populated": 991
+    },
+    {
+      "family": "P_ENDO_CONSULT",
+      "field": "allergies",
+      "populated": 1523,
+      "empty": 477
+    },
+    {
+      "family": "P_ENDO_CONSULT",
+      "field": "llm_summary_risk_flags",
+      "empty": 1518,
+      "populated": 482
+    },
+    {
+      "family": "P_ENDO_CONSULT",
+      "field": "medications",
+      "populated": 1731,
+      "empty": 269
+    },
+    {
+      "family": "P_ENDO_CONSULT",
+      "field": "risk_factors",
+      "populated": 1327,
+      "empty": 673
+    },
+    {
+      "family": "P_ENDO_CONSULT",
+      "field": "sdoh_factors",
+      "populated": 1010,
+      "empty": 990
+    },
+    {
+      "family": "P_HYGIENE_RECALL",
+      "field": "allergies",
+      "empty": 495,
+      "populated": 1505
+    },
+    {
+      "family": "P_HYGIENE_RECALL",
+      "field": "llm_summary_risk_flags",
+      "empty": 1957,
+      "populated": 43
+    },
+    {
+      "family": "P_HYGIENE_RECALL",
+      "field": "medications",
+      "populated": 1768,
+      "empty": 232
+    },
+    {
+      "family": "P_HYGIENE_RECALL",
+      "field": "risk_factors",
+      "populated": 1333,
+      "empty": 667
+    },
+    {
+      "family": "P_HYGIENE_RECALL",
+      "field": "sdoh_factors",
+      "empty": 2000
+    },
+    {
+      "family": "P_IMPLANT_FU",
+      "field": "allergies",
+      "empty": 473,
+      "populated": 1527
+    },
+    {
+      "family": "P_IMPLANT_FU",
+      "field": "llm_summary_risk_flags",
+      "empty": 1944,
+      "populated": 56
+    },
+    {
+      "family": "P_IMPLANT_FU",
+      "field": "medications",
+      "populated": 1867,
+      "empty": 133
+    },
+    {
+      "family": "P_IMPLANT_FU",
+      "field": "risk_factors",
+      "populated": 1345,
+      "empty": 655
+    },
+    {
+      "family": "P_IMPLANT_FU",
+      "field": "sdoh_factors",
+      "empty": 2000
+    },
+    {
+      "family": "P_ORALSURG_EXT",
+      "field": "allergies",
+      "empty": 504,
+      "populated": 1496
+    },
+    {
+      "family": "P_ORALSURG_EXT",
+      "field": "llm_summary_risk_flags",
+      "empty": 1702,
+      "populated": 298
+    },
+    {
+      "family": "P_ORALSURG_EXT",
+      "field": "medications",
+      "populated": 2000
+    },
+    {
+      "family": "P_ORALSURG_EXT",
+      "field": "risk_factors",
+      "empty": 687,
+      "populated": 1313
+    },
+    {
+      "family": "P_ORALSURG_EXT",
+      "field": "sdoh_factors",
+      "populated": 985,
+      "empty": 1015
+    },
+    {
+      "family": "P_PED_RECALL",
+      "field": "allergies",
+      "empty": 502,
+      "populated": 1498
+    },
+    {
+      "family": "P_PED_RECALL",
+      "field": "llm_summary_risk_flags",
+      "empty": 1895,
+      "populated": 105
+    },
+    {
+      "family": "P_PED_RECALL",
+      "field": "medications",
+      "populated": 1761,
+      "empty": 239
+    },
+    {
+      "family": "P_PED_RECALL",
+      "field": "risk_factors",
+      "populated": 1317,
+      "empty": 683
+    },
+    {
+      "family": "P_PED_RECALL",
+      "field": "sdoh_factors",
+      "populated": 995,
+      "empty": 1005
+    },
+    {
+      "family": "P_PED_TRAUMA",
+      "field": "allergies",
+      "populated": 1500,
+      "empty": 500
+    },
+    {
+      "family": "P_PED_TRAUMA",
+      "field": "llm_summary_risk_flags",
+      "empty": 1255,
+      "populated": 745
+    },
+    {
+      "family": "P_PED_TRAUMA",
+      "field": "medications",
+      "populated": 2000
+    },
+    {
+      "family": "P_PED_TRAUMA",
+      "field": "risk_factors",
+      "empty": 977,
+      "populated": 1023
+    },
+    {
+      "family": "P_PED_TRAUMA",
+      "field": "sdoh_factors",
+      "empty": 2000
+    },
+    {
+      "family": "P_PERIO_MAINT",
+      "field": "allergies",
+      "populated": 1482,
+      "empty": 518
+    },
+    {
+      "family": "P_PERIO_MAINT",
+      "field": "llm_summary_risk_flags",
+      "empty": 759,
+      "populated": 1241
+    },
+    {
+      "family": "P_PERIO_MAINT",
+      "field": "medications",
+      "populated": 1776,
+      "empty": 224
+    },
+    {
+      "family": "P_PERIO_MAINT",
+      "field": "risk_factors",
+      "populated": 1306,
+      "empty": 694
+    },
+    {
+      "family": "P_PERIO_MAINT",
+      "field": "sdoh_factors",
+      "populated": 961,
+      "empty": 1039
+    },
+    {
+      "family": "P_PROSTHO_CROWN",
+      "field": "allergies",
+      "populated": 1491,
+      "empty": 509
+    },
+    {
+      "family": "P_PROSTHO_CROWN",
+      "field": "llm_summary_risk_flags",
+      "empty": 1559,
+      "populated": 441
+    },
+    {
+      "family": "P_PROSTHO_CROWN",
+      "field": "medications",
+      "populated": 1747,
+      "empty": 253
+    },
+    {
+      "family": "P_PROSTHO_CROWN",
+      "field": "risk_factors",
+      "empty": 671,
+      "populated": 1329
+    },
+    {
+      "family": "P_PROSTHO_CROWN",
+      "field": "sdoh_factors",
+      "empty": 2000
+    },
+    {
+      "family": "P_RESTORATIVE_CARIES",
+      "field": "allergies",
+      "empty": 510,
+      "populated": 1490
+    },
+    {
+      "family": "P_RESTORATIVE_CARIES",
+      "field": "llm_summary_risk_flags",
+      "empty": 1744,
+      "populated": 256
+    },
+    {
+      "family": "P_RESTORATIVE_CARIES",
+      "field": "medications",
+      "populated": 2000
+    },
+    {
+      "family": "P_RESTORATIVE_CARIES",
+      "field": "risk_factors",
+      "empty": 681,
+      "populated": 1319
+    },
+    {
+      "family": "P_RESTORATIVE_CARIES",
+      "field": "sdoh_factors",
+      "empty": 1024,
+      "populated": 976
+    }
+  ],
+  "clinical_correctness_assessed": false,
+  "dataset_modified": false
+}

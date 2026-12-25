@@ -1,0 +1,7 @@
+variant,method,records,clusters,singletons,multi_clusters,records_in_multi,largest,direct_pairs,cross_family_pairs,cross_family_clusters
+original,80,20000,19906,19814,92,186,3,94,0,0
+original,90,20000,19997,19994,3,6,2,3,0,0
+original,95,20000,19999,19998,1,2,2,1,0,0
+masked,80,20000,19940,19882,58,118,3,60,0,0
+masked,90,20000,19999,19998,1,2,2,1,0,0
+masked,95,20000,19999,19998,1,2,2,1,0,0

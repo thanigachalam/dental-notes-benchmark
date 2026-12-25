@@ -1,0 +1,30 @@
+field,value,count
+generation_method,"""template_llm""",6707
+generation_method,"""template_rule_hybrid""",6659
+generation_method,"""hybrid_prompt_pipeline""",6634
+has_summary,true,20000
+llm_summary_model,"""llama3.1:8b-instruct-q4_K_M""",20000
+llm_summary_prompt_version,"""llm_summary_note_v2.0_ollama_expanded_6_8_sentence_handoff""",20000
+llm_summary_provider,"""ollama""",20000
+llm_summary_risk_flags,[],15811
+llm_summary_risk_flags,"[""used_corrective_retry"", ""deterministic_required_fact_repair""]",2058
+llm_summary_risk_flags,"[""used_corrective_retry""]",1743
+llm_summary_risk_flags,"[""used_corrective_retry"", ""soft_validation_warning:percussion_not_mentioned""]",170
+llm_summary_risk_flags,"[""deterministic_required_fact_repair""]",62
+llm_summary_risk_flags,"[""used_corrective_retry"", ""soft_validation_warning:imaging_or_radiograph_not_mentioned""]",59
+llm_summary_risk_flags,"[""used_corrective_retry"", ""soft_validation_warning:imaging_or_radiograph_not_mentioned"", ""deterministic_required_fact_repair""]",54
+llm_summary_risk_flags,"[""used_corrective_retry"", ""soft_validation_warning:percussion_not_mentioned"", ""deterministic_required_fact_repair""]",32
+llm_summary_risk_flags,"[""used_corrective_retry"", ""soft_validation_warning:medication_or_anesthesia_not_mentioned""]",3
+llm_summary_risk_flags,"[""soft_validation_warning:percussion_not_mentioned""]",3
+llm_summary_risk_flags,"[""soft_validation_warning:imaging_or_radiograph_not_mentioned"", ""deterministic_required_fact_repair""]",2
+llm_summary_risk_flags,"[""soft_validation_warning:imaging_or_radiograph_not_mentioned""]",2
+llm_summary_risk_flags,"[""used_corrective_retry"", ""soft_validation_warning:medication_or_anesthesia_not_mentioned"", ""deterministic_required_fact_repair""]",1
+llm_summary_source,"""ollama_generated""",20000
+llm_summary_style,"""expanded_clinical_handoff""",20000
+llm_summary_validation_errors,[],20000
+llm_summary_validation_status,"""passed""",20000
+summary_source,"""synthetic_reviewed""",12086
+summary_source,"""hybrid_review""",5914
+summary_source,"""expert""",2000
+summary_type,"""SOAP""",10061
+summary_type,"""brief_clinical_summary""",9939

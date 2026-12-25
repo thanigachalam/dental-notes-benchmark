@@ -1,0 +1,23 @@
+{
+  "milestone": "v2.13A.5.3",
+  "reconciliation_passed": true,
+  "records_verified": 20000,
+  "annotation_rows_verified": 67694,
+  "logical_review_rows": 885,
+  "independently_detected_cooccurrences": 885,
+  "cooccurrence_id_sets_identical": true,
+  "field_aggregates_reconciled": true,
+  "annotation_inventory_reconciled": true,
+  "risk_narrative_gaps": 3113,
+  "expanded_annotation_only_risk_matches": 9,
+  "risk_gaps_outside_ehr_shortform": 0,
+  "clinical_sample_records": 150,
+  "clinical_sample_flagged_overlap": 6,
+  "clinical_sample_modified": false,
+  "clinical_review_results_used": false,
+  "independent_lexical_matching_repeated": false,
+  "clinical_correctness_assessed": false,
+  "medication_safety_assessed": false,
+  "dataset_modified": false,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35"
+}

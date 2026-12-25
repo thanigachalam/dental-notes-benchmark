@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "configurations": 80,
+  "legacy_replay_mismatches": 0,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "masked_sha256": "82a678a40d282a3e6a551dccd3f3d7d81d635dbaad4881652ee2b99f00609240",
+  "scope": "all=complete codebook; seen=train-supported; test_supported=test-positive; seen_test_supported=intersection; fixed across methods and variants",
+  "prediction_sha256": "fe8140a81e831e90b8c291b2a1cccd2aa374d216deaf25c1916c973ad33619ed"
+}

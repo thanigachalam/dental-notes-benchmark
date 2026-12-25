@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "configurations_verified": 10,
+  "record_evaluations": 40000,
+  "paired_records": 20000,
+  "changed_predictions_after_masking": 0,
+  "pooled": {
+    "original": {
+      "records": 20000,
+      "tp": 20000,
+      "fp": 0,
+      "fn": 1605,
+      "micro_precision": 1.0,
+      "micro_recall": 0.9257116408238834,
+      "micro_f1": 0.9614229059007331,
+      "exact_set_match": 0.91975
+    },
+    "masked": {
+      "records": 20000,
+      "tp": 20000,
+      "fp": 0,
+      "fn": 1605,
+      "micro_precision": 1.0,
+      "micro_recall": 0.9257116408238834,
+      "micro_f1": 0.9614229059007331,
+      "exact_set_match": 0.91975
+    }
+  }
+}

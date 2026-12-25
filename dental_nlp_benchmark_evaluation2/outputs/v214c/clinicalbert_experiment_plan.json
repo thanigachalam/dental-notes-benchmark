@@ -1,0 +1,542 @@
+[
+  {
+    "run_id": "fold01_diagnosis_original_seed42",
+    "fold": 1,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 42,
+    "pilot": true,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_diagnosis_original_seed123",
+    "fold": 1,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_diagnosis_original_seed2026",
+    "fold": 1,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_diagnosis_alias_aware_seed42",
+    "fold": 1,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": true,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_diagnosis_alias_aware_seed123",
+    "fold": 1,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_diagnosis_alias_aware_seed2026",
+    "fold": 1,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_procedure_original_seed42",
+    "fold": 1,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 42,
+    "pilot": true,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_procedure_original_seed123",
+    "fold": 1,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_procedure_original_seed2026",
+    "fold": 1,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_procedure_alias_aware_seed42",
+    "fold": 1,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": true,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_procedure_alias_aware_seed123",
+    "fold": 1,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold01_procedure_alias_aware_seed2026",
+    "fold": 1,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_diagnosis_original_seed42",
+    "fold": 2,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_diagnosis_original_seed123",
+    "fold": 2,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_diagnosis_original_seed2026",
+    "fold": 2,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_diagnosis_alias_aware_seed42",
+    "fold": 2,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_diagnosis_alias_aware_seed123",
+    "fold": 2,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_diagnosis_alias_aware_seed2026",
+    "fold": 2,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_procedure_original_seed42",
+    "fold": 2,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_procedure_original_seed123",
+    "fold": 2,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_procedure_original_seed2026",
+    "fold": 2,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_procedure_alias_aware_seed42",
+    "fold": 2,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_procedure_alias_aware_seed123",
+    "fold": 2,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold02_procedure_alias_aware_seed2026",
+    "fold": 2,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_diagnosis_original_seed42",
+    "fold": 3,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_diagnosis_original_seed123",
+    "fold": 3,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_diagnosis_original_seed2026",
+    "fold": 3,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_diagnosis_alias_aware_seed42",
+    "fold": 3,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_diagnosis_alias_aware_seed123",
+    "fold": 3,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_diagnosis_alias_aware_seed2026",
+    "fold": 3,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_procedure_original_seed42",
+    "fold": 3,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_procedure_original_seed123",
+    "fold": 3,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_procedure_original_seed2026",
+    "fold": 3,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_procedure_alias_aware_seed42",
+    "fold": 3,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_procedure_alias_aware_seed123",
+    "fold": 3,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold03_procedure_alias_aware_seed2026",
+    "fold": 3,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_diagnosis_original_seed42",
+    "fold": 4,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_diagnosis_original_seed123",
+    "fold": 4,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_diagnosis_original_seed2026",
+    "fold": 4,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_diagnosis_alias_aware_seed42",
+    "fold": 4,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_diagnosis_alias_aware_seed123",
+    "fold": 4,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_diagnosis_alias_aware_seed2026",
+    "fold": 4,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_procedure_original_seed42",
+    "fold": 4,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_procedure_original_seed123",
+    "fold": 4,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_procedure_original_seed2026",
+    "fold": 4,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_procedure_alias_aware_seed42",
+    "fold": 4,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_procedure_alias_aware_seed123",
+    "fold": 4,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold04_procedure_alias_aware_seed2026",
+    "fold": 4,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_diagnosis_original_seed42",
+    "fold": 5,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_diagnosis_original_seed123",
+    "fold": 5,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_diagnosis_original_seed2026",
+    "fold": 5,
+    "task": "diagnosis",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_diagnosis_alias_aware_seed42",
+    "fold": 5,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_diagnosis_alias_aware_seed123",
+    "fold": 5,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_diagnosis_alias_aware_seed2026",
+    "fold": 5,
+    "task": "diagnosis",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_procedure_original_seed42",
+    "fold": 5,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_procedure_original_seed123",
+    "fold": 5,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_procedure_original_seed2026",
+    "fold": 5,
+    "task": "procedure",
+    "variant": "original",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_procedure_alias_aware_seed42",
+    "fold": 5,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 42,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_procedure_alias_aware_seed123",
+    "fold": 5,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 123,
+    "pilot": false,
+    "expected_test_records": 4000
+  },
+  {
+    "run_id": "fold05_procedure_alias_aware_seed2026",
+    "fold": 5,
+    "task": "procedure",
+    "variant": "alias_aware",
+    "seed": 2026,
+    "pilot": false,
+    "expected_test_records": 4000
+  }
+]

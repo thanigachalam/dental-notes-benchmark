@@ -1,0 +1,12 @@
+procedure_category,annotations,NARRATIVE_SUPPORTED,SUPPLEMENTARY_ONLY,AMBIGUOUS_ONLY,NO_EXPLICIT_SUPPORT,concise_missing,expanded_missing
+anesthesia,6000,6000,0,0,0,2000,531
+diagnostic,18000,8000,0,10000,0,10000,11746
+emergency,8000,8000,0,0,0,2000,3375
+endodontics,6000,6000,0,0,0,2000,1272
+implant,2000,2000,0,0,0,0,954
+oral_surgery,6000,6000,0,0,0,2000,2673
+periodontics,2000,2000,0,0,0,0,0
+preventive,12000,6000,0,0,6000,8000,6698
+prosthodontics,10000,10000,0,0,0,2000,3115
+restorative,4000,4000,0,0,0,2000,1308
+trauma,4000,4000,0,0,0,2000,1681

@@ -1,0 +1,11 @@
+family,additional_narrative_tooth_ids,child_permanent_annotations,finding_annotations,finding_codes_with_direct_dx_mapping,finding_codes_without_direct_dx_mapping,linked_unique_procedure_codes,matching_tooth_suffix_links,narrative_exact_tooth_set_match,permanent_tooth_annotations,primary_tooth_annotations,procedure_codes,procedure_links,records,records_with_additional_structured_teeth,records_with_review_indicators,records_with_structural_flags,records_with_unlinked_procedures,resolved_procedure_links,review_indicators,structural_flags,tooth_annotations,tooth_annotations_with_narrative_match,tooth_annotations_without_links,tooth_annotations_without_narrative_match,tooth_specific_procedure_links,unlinked_unique_procedure_codes,unsuffixed_procedure_links
+P_EMERG_ABSCESS,0,0,2286,2286,0,4000,4000,2000,2000,0,8000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,4000,4000,0
+P_ENDO_CONSULT,0,0,2642,2642,0,4000,4000,2000,2000,0,8000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,4000,4000,0
+P_HYGIENE_RECALL,0,0,2294,2294,0,4000,0,2000,2000,0,6000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,0,2000,4000
+P_IMPLANT_FU,0,0,2000,2000,0,4000,4000,2000,2000,0,6000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,4000,2000,0
+P_ORALSURG_EXT,0,0,2000,2000,0,4000,4000,2000,2000,0,10000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,4000,6000,0
+P_PED_RECALL,0,665,2278,2278,0,4000,0,2000,665,1335,8000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,0,4000,4000
+P_PED_TRAUMA,0,1394,3721,3008,713,4000,4000,1287,2713,0,10000,4000,2000,713,713,0,2000,4000,713,0,2713,2000,713,713,4000,6000,0
+P_PERIO_MAINT,0,0,3094,2202,892,4000,0,1108,2892,0,6000,4892,2000,892,892,0,2000,4892,892,0,2892,2000,0,892,0,2000,4892
+P_PROSTHO_CROWN,0,0,2000,2000,0,4000,4000,2000,2000,0,8000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,4000,4000,0
+P_RESTORATIVE_CARIES,0,0,2218,2218,0,4000,4000,2000,2000,0,8000,4000,2000,0,0,0,2000,4000,0,0,2000,2000,0,0,4000,4000,0

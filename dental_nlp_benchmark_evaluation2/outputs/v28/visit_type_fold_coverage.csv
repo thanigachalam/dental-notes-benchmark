@@ -1,0 +1,11 @@
+fold,split,train_classes,split_classes,unseen_classes,seen_records,records,seen_fraction,unseen_labels
+1,validation,6,2,2,0,4000,0.0,"[""implant_followup"", ""recall""]"
+1,test,6,2,1,2000,4000,0.5,"[""endo_consult""]"
+2,validation,5,2,2,0,4000,0.0,"[""oral_surgery"", ""pediatric_recall""]"
+2,test,5,2,2,0,4000,0.0,"[""implant_followup"", ""recall""]"
+3,validation,6,2,1,2000,4000,0.5,"[""perio_maintenance""]"
+3,test,6,2,2,0,4000,0.0,"[""oral_surgery"", ""pediatric_recall""]"
+4,validation,6,2,2,0,4000,0.0,"[""prosthodontic_restoration"", ""restorative""]"
+4,test,6,2,1,2000,4000,0.5,"[""perio_maintenance""]"
+5,validation,6,2,1,2000,4000,0.5,"[""endo_consult""]"
+5,test,6,2,2,0,4000,0.0,"[""prosthodontic_restoration"", ""restorative""]"

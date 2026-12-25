@@ -1,0 +1,6 @@
+flag,records
+deterministic_required_fact_repair,2209
+soft_validation_warning:imaging_or_radiograph_not_mentioned,117
+soft_validation_warning:medication_or_anesthesia_not_mentioned,4
+soft_validation_warning:percussion_not_mentioned,205
+used_corrective_retry,4120

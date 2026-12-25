@@ -1,0 +1,32 @@
+{
+  "milestone": "v2.14B.3.2",
+  "model": "emilyalsentzer/Bio_ClinicalBERT",
+  "configuration_revision": "d5892b39a4adaed74b92212a44081509db72f87b",
+  "tokenizer_revision": "d5892b39a4adaed74b92212a44081509db72f87b",
+  "weights_revision": "3c22c28ae9c1619228e31dc7630645fee6081c98",
+  "assembly_method": "local_cached_files",
+  "single_repository_revision": false,
+  "conversion_provenance_verified": false,
+  "original_cache_modified": false,
+  "files": {
+    "config.json": {
+      "source_revision": "d5892b39a4adaed74b92212a44081509db72f87b",
+      "sha256": "4a470c65801cab55fc1cc5854aa2bfebc18428ac1989777e9acefc5a9f0c1444",
+      "bytes": 385,
+      "copy_verified": true
+    },
+    "vocab.txt": {
+      "source_revision": "d5892b39a4adaed74b92212a44081509db72f87b",
+      "sha256": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+      "bytes": 213450,
+      "copy_verified": true
+    },
+    "model.safetensors": {
+      "source_revision": "3c22c28ae9c1619228e31dc7630645fee6081c98",
+      "sha256": "8be68051587eb0bcf04fc8e0853c703a088f8aec9bbf54336a9bd899599494ed",
+      "bytes": 435755888,
+      "copy_verified": true
+    }
+  },
+  "passed": true
+}

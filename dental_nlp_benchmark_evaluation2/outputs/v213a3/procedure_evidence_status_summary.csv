@@ -1,0 +1,2 @@
+procedure_evidence_status,records,procedure_annotations,narrative_supported,supplementary_only,ambiguous_only,no_explicit_source_support,additional_narrative_codes,concise_missing_codes,expanded_missing_codes,records_with_source_gap,records_with_ambiguity,records_with_additional_codes,records_with_concise_gap,records_with_expanded_gap,narrative_exact_match
+"""explicit_text_supported""",20000,78000,62000,0,10000,6000,4064,32000,33353,4000,10000,4064,18000,17988,3959

@@ -1,0 +1,1483 @@
+{
+  "milestone": "v2.14C.2",
+  "configurations_checked": 20,
+  "unique_records": 20000,
+  "family_overlap": 0,
+  "prompt_overlap": 0,
+  "training_performed": false,
+  "configurations": [
+    {
+      "fold": 1,
+      "task": "diagnosis",
+      "variant": "original",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 32,
+      "families": {
+        "train": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ],
+        "test": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 32,
+          "label_assignments": 13706,
+          "seen_label_assignments": 13706,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 15,
+          "label_assignments": 4294,
+          "seen_label_assignments": 1974,
+          "seen_label_coverage": 0.45971122496506756,
+          "unseen_labels": [
+            "G47.63",
+            "K03.1",
+            "K03.89",
+            "K08.49",
+            "M27.61",
+            "M27.62",
+            "M27.63",
+            "M27.69"
+          ],
+          "records_with_unseen_labels": 2320
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 11,
+          "label_assignments": 4928,
+          "seen_label_assignments": 1142,
+          "seen_label_coverage": 0.231737012987013,
+          "unseen_labels": [
+            "K04.01",
+            "K04.02",
+            "K04.1",
+            "K04.4",
+            "K04.5",
+            "K04.6",
+            "K04.8",
+            "K12.2",
+            "L03.90"
+          ],
+          "records_with_unseen_labels": 3469
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 1,
+      "task": "diagnosis",
+      "variant": "alias_aware",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 32,
+      "families": {
+        "train": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ],
+        "test": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 32,
+          "label_assignments": 13706,
+          "seen_label_assignments": 13706,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 15,
+          "label_assignments": 4294,
+          "seen_label_assignments": 1974,
+          "seen_label_coverage": 0.45971122496506756,
+          "unseen_labels": [
+            "G47.63",
+            "K03.1",
+            "K03.89",
+            "K08.49",
+            "M27.61",
+            "M27.62",
+            "M27.63",
+            "M27.69"
+          ],
+          "records_with_unseen_labels": 2320
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 11,
+          "label_assignments": 4928,
+          "seen_label_assignments": 1142,
+          "seen_label_coverage": 0.231737012987013,
+          "unseen_labels": [
+            "K04.01",
+            "K04.02",
+            "K04.1",
+            "K04.4",
+            "K04.5",
+            "K04.6",
+            "K04.8",
+            "K12.2",
+            "L03.90"
+          ],
+          "records_with_unseen_labels": 3469
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 1,
+      "task": "procedure",
+      "variant": "original",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 22,
+      "families": {
+        "train": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ],
+        "test": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 22,
+          "label_assignments": 50000,
+          "seen_label_assignments": 50000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 6,
+          "label_assignments": 12000,
+          "seen_label_assignments": 6000,
+          "seen_label_coverage": 0.5,
+          "unseen_labels": [
+            "PROC_EXAM",
+            "PROC_IMPLANT_CHECK",
+            "PROC_OCCLUSION_CHECK"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 7,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_EMERG_EVAL",
+            "PROC_I_AND_D",
+            "PROC_PRESCRIBE",
+            "PROC_PULPOTOMY",
+            "PROC_PULP_TEST",
+            "PROC_TEMP_REST"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 1,
+      "task": "procedure",
+      "variant": "alias_aware",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 22,
+      "families": {
+        "train": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ],
+        "test": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 22,
+          "label_assignments": 50000,
+          "seen_label_assignments": 50000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 6,
+          "label_assignments": 12000,
+          "seen_label_assignments": 6000,
+          "seen_label_coverage": 0.5,
+          "unseen_labels": [
+            "PROC_EXAM",
+            "PROC_IMPLANT_CHECK",
+            "PROC_OCCLUSION_CHECK"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 7,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_EMERG_EVAL",
+            "PROC_I_AND_D",
+            "PROC_PRESCRIBE",
+            "PROC_PULPOTOMY",
+            "PROC_PULP_TEST",
+            "PROC_TEMP_REST"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 2,
+      "task": "diagnosis",
+      "variant": "original",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 34,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "test": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 34,
+          "label_assignments": 14356,
+          "seen_label_assignments": 14356,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 14,
+          "label_assignments": 4278,
+          "seen_label_assignments": 2139,
+          "seen_label_coverage": 0.5,
+          "unseen_labels": [
+            "K00.6",
+            "K01.0",
+            "K01.1",
+            "K03.6",
+            "K08.3",
+            "Z01.20",
+            "Z01.21"
+          ],
+          "records_with_unseen_labels": 1861
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 15,
+          "label_assignments": 4294,
+          "seen_label_assignments": 1109,
+          "seen_label_coverage": 0.2582673497904052,
+          "unseen_labels": [
+            "G47.63",
+            "K03.1",
+            "K03.6",
+            "K03.89",
+            "K08.49",
+            "M27.61",
+            "M27.62",
+            "M27.63",
+            "M27.69",
+            "Z01.20",
+            "Z01.21"
+          ],
+          "records_with_unseen_labels": 2891
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 2,
+      "task": "diagnosis",
+      "variant": "alias_aware",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 34,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "test": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 34,
+          "label_assignments": 14356,
+          "seen_label_assignments": 14356,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 14,
+          "label_assignments": 4278,
+          "seen_label_assignments": 2139,
+          "seen_label_coverage": 0.5,
+          "unseen_labels": [
+            "K00.6",
+            "K01.0",
+            "K01.1",
+            "K03.6",
+            "K08.3",
+            "Z01.20",
+            "Z01.21"
+          ],
+          "records_with_unseen_labels": 1861
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 15,
+          "label_assignments": 4294,
+          "seen_label_assignments": 1109,
+          "seen_label_coverage": 0.2582673497904052,
+          "unseen_labels": [
+            "G47.63",
+            "K03.1",
+            "K03.6",
+            "K03.89",
+            "K08.49",
+            "M27.61",
+            "M27.62",
+            "M27.63",
+            "M27.69",
+            "Z01.20",
+            "Z01.21"
+          ],
+          "records_with_unseen_labels": 2891
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 2,
+      "task": "procedure",
+      "variant": "original",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 22,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "test": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 22,
+          "label_assignments": 48000,
+          "seen_label_assignments": 48000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 9,
+          "label_assignments": 18000,
+          "seen_label_assignments": 6000,
+          "seen_label_coverage": 0.3333333333333333,
+          "unseen_labels": [
+            "PROC_EXT_SIMPLE",
+            "PROC_EXT_SURGICAL",
+            "PROC_FLUORIDE",
+            "PROC_POSTOP",
+            "PROC_PROPHY",
+            "PROC_SEALANT"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 6,
+          "label_assignments": 12000,
+          "seen_label_assignments": 2000,
+          "seen_label_coverage": 0.16666666666666666,
+          "unseen_labels": [
+            "PROC_EXAM",
+            "PROC_FLUORIDE",
+            "PROC_IMPLANT_CHECK",
+            "PROC_OCCLUSION_CHECK",
+            "PROC_PROPHY"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 2,
+      "task": "procedure",
+      "variant": "alias_aware",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 22,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "test": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 22,
+          "label_assignments": 48000,
+          "seen_label_assignments": 48000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 9,
+          "label_assignments": 18000,
+          "seen_label_assignments": 6000,
+          "seen_label_coverage": 0.3333333333333333,
+          "unseen_labels": [
+            "PROC_EXT_SIMPLE",
+            "PROC_EXT_SURGICAL",
+            "PROC_FLUORIDE",
+            "PROC_POSTOP",
+            "PROC_PROPHY",
+            "PROC_SEALANT"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 6,
+          "label_assignments": 12000,
+          "seen_label_assignments": 2000,
+          "seen_label_coverage": 0.16666666666666666,
+          "unseen_labels": [
+            "PROC_EXAM",
+            "PROC_FLUORIDE",
+            "PROC_IMPLANT_CHECK",
+            "PROC_OCCLUSION_CHECK",
+            "PROC_PROPHY"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 3,
+      "task": "diagnosis",
+      "variant": "original",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 34,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "test": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 34,
+          "label_assignments": 13440,
+          "seen_label_assignments": 13440,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 5210,
+          "seen_label_assignments": 237,
+          "seen_label_coverage": 0.045489443378119,
+          "unseen_labels": [
+            "K05.00",
+            "K05.312",
+            "K05.313",
+            "K05.322",
+            "K05.323",
+            "K05.5",
+            "K06.0",
+            "S01.512A",
+            "S02.5XXA",
+            "S03.2XXA",
+            "S09.93XA"
+          ],
+          "records_with_unseen_labels": 3763
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 14,
+          "label_assignments": 4278,
+          "seen_label_assignments": 2648,
+          "seen_label_coverage": 0.6189808321645629,
+          "unseen_labels": [
+            "K00.6",
+            "K01.0",
+            "K01.1",
+            "K05.5",
+            "K08.3"
+          ],
+          "records_with_unseen_labels": 1630
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 3,
+      "task": "diagnosis",
+      "variant": "alias_aware",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 34,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "test": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 34,
+          "label_assignments": 13440,
+          "seen_label_assignments": 13440,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 5210,
+          "seen_label_assignments": 237,
+          "seen_label_coverage": 0.045489443378119,
+          "unseen_labels": [
+            "K05.00",
+            "K05.312",
+            "K05.313",
+            "K05.322",
+            "K05.323",
+            "K05.5",
+            "K06.0",
+            "S01.512A",
+            "S02.5XXA",
+            "S03.2XXA",
+            "S09.93XA"
+          ],
+          "records_with_unseen_labels": 3763
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 14,
+          "label_assignments": 4278,
+          "seen_label_assignments": 2648,
+          "seen_label_coverage": 0.6189808321645629,
+          "unseen_labels": [
+            "K00.6",
+            "K01.0",
+            "K01.1",
+            "K05.5",
+            "K08.3"
+          ],
+          "records_with_unseen_labels": 1630
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 3,
+      "task": "procedure",
+      "variant": "original",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 20,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "test": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 20,
+          "label_assignments": 44000,
+          "seen_label_assignments": 44000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 2000,
+          "seen_label_coverage": 0.125,
+          "unseen_labels": [
+            "PROC_FLEX_SPLINT",
+            "PROC_OHI",
+            "PROC_PERIAPICAL_XR",
+            "PROC_PERIO_MAINT",
+            "PROC_RAD_REVIEW",
+            "PROC_REPOSITION",
+            "PROC_TRAUMA_EVAL"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 9,
+          "label_assignments": 18000,
+          "seen_label_assignments": 10000,
+          "seen_label_coverage": 0.5555555555555556,
+          "unseen_labels": [
+            "PROC_EXT_SIMPLE",
+            "PROC_EXT_SURGICAL",
+            "PROC_POSTOP",
+            "PROC_SEALANT"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 3,
+      "task": "procedure",
+      "variant": "alias_aware",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 20,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "validation": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "test": [
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 20,
+          "label_assignments": 44000,
+          "seen_label_assignments": 44000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 2000,
+          "seen_label_coverage": 0.125,
+          "unseen_labels": [
+            "PROC_FLEX_SPLINT",
+            "PROC_OHI",
+            "PROC_PERIAPICAL_XR",
+            "PROC_PERIO_MAINT",
+            "PROC_RAD_REVIEW",
+            "PROC_REPOSITION",
+            "PROC_TRAUMA_EVAL"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 9,
+          "label_assignments": 18000,
+          "seen_label_assignments": 10000,
+          "seen_label_coverage": 0.5555555555555556,
+          "unseen_labels": [
+            "PROC_EXT_SIMPLE",
+            "PROC_EXT_SURGICAL",
+            "PROC_POSTOP",
+            "PROC_SEALANT"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 4,
+      "task": "diagnosis",
+      "variant": "original",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 34,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "validation": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "test": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 34,
+          "label_assignments": 13500,
+          "seen_label_assignments": 13500,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 4218,
+          "seen_label_assignments": 2207,
+          "seen_label_coverage": 0.5232337600758653,
+          "unseen_labels": [
+            "K02.7",
+            "K08.50",
+            "K08.51",
+            "K08.531",
+            "K08.59"
+          ],
+          "records_with_unseen_labels": 2011
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 5210,
+          "seen_label_assignments": 479,
+          "seen_label_coverage": 0.09193857965451056,
+          "unseen_labels": [
+            "K05.00",
+            "K05.312",
+            "K05.313",
+            "K05.322",
+            "K05.323",
+            "K06.0",
+            "S01.512A",
+            "S02.5XXA",
+            "S03.2XXA",
+            "S09.93XA"
+          ],
+          "records_with_unseen_labels": 3521
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 4,
+      "task": "diagnosis",
+      "variant": "alias_aware",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 34,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "validation": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "test": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 34,
+          "label_assignments": 13500,
+          "seen_label_assignments": 13500,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 4218,
+          "seen_label_assignments": 2207,
+          "seen_label_coverage": 0.5232337600758653,
+          "unseen_labels": [
+            "K02.7",
+            "K08.50",
+            "K08.51",
+            "K08.531",
+            "K08.59"
+          ],
+          "records_with_unseen_labels": 2011
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 5210,
+          "seen_label_assignments": 479,
+          "seen_label_coverage": 0.09193857965451056,
+          "unseen_labels": [
+            "K05.00",
+            "K05.312",
+            "K05.313",
+            "K05.322",
+            "K05.323",
+            "K06.0",
+            "S01.512A",
+            "S02.5XXA",
+            "S03.2XXA",
+            "S09.93XA"
+          ],
+          "records_with_unseen_labels": 3521
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 4,
+      "task": "procedure",
+      "variant": "original",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 18,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "validation": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "test": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 18,
+          "label_assignments": 46000,
+          "seen_label_assignments": 46000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_CEMENT_RESEAT",
+            "PROC_COMPOSITE",
+            "PROC_CROWN_PREP",
+            "PROC_IMPRESSION",
+            "PROC_OCCLUSAL_ADJ",
+            "PROC_TEMP_CROWN"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 2000,
+          "seen_label_coverage": 0.125,
+          "unseen_labels": [
+            "PROC_FLEX_SPLINT",
+            "PROC_OHI",
+            "PROC_PERIAPICAL_XR",
+            "PROC_PERIO_MAINT",
+            "PROC_RAD_REVIEW",
+            "PROC_REPOSITION",
+            "PROC_TRAUMA_EVAL"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 4,
+      "task": "procedure",
+      "variant": "alias_aware",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 18,
+      "families": {
+        "train": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT",
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL"
+        ],
+        "validation": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ],
+        "test": [
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 18,
+          "label_assignments": 46000,
+          "seen_label_assignments": 46000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_CEMENT_RESEAT",
+            "PROC_COMPOSITE",
+            "PROC_CROWN_PREP",
+            "PROC_IMPRESSION",
+            "PROC_OCCLUSAL_ADJ",
+            "PROC_TEMP_CROWN"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 2000,
+          "seen_label_coverage": 0.125,
+          "unseen_labels": [
+            "PROC_FLEX_SPLINT",
+            "PROC_OHI",
+            "PROC_PERIAPICAL_XR",
+            "PROC_PERIO_MAINT",
+            "PROC_RAD_REVIEW",
+            "PROC_REPOSITION",
+            "PROC_TRAUMA_EVAL"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 5,
+      "task": "diagnosis",
+      "variant": "original",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 35,
+      "families": {
+        "train": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "validation": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ],
+        "test": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 35,
+          "label_assignments": 13782,
+          "seen_label_assignments": 13782,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 11,
+          "label_assignments": 4928,
+          "seen_label_assignments": 1142,
+          "seen_label_coverage": 0.231737012987013,
+          "unseen_labels": [
+            "K04.01",
+            "K04.02",
+            "K04.1",
+            "K04.4",
+            "K04.5",
+            "K04.6",
+            "K04.8",
+            "K12.2",
+            "L03.90"
+          ],
+          "records_with_unseen_labels": 3469
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 4218,
+          "seen_label_assignments": 2207,
+          "seen_label_coverage": 0.5232337600758653,
+          "unseen_labels": [
+            "K02.7",
+            "K08.50",
+            "K08.51",
+            "K08.531",
+            "K08.59"
+          ],
+          "records_with_unseen_labels": 2011
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 5,
+      "task": "diagnosis",
+      "variant": "alias_aware",
+      "full_codebook_labels": 49,
+      "training_supported_labels": 35,
+      "families": {
+        "train": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "validation": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ],
+        "test": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 35,
+          "label_assignments": 13782,
+          "seen_label_assignments": 13782,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 11,
+          "label_assignments": 4928,
+          "seen_label_assignments": 1142,
+          "seen_label_coverage": 0.231737012987013,
+          "unseen_labels": [
+            "K04.01",
+            "K04.02",
+            "K04.1",
+            "K04.4",
+            "K04.5",
+            "K04.6",
+            "K04.8",
+            "K12.2",
+            "L03.90"
+          ],
+          "records_with_unseen_labels": 3469
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 12,
+          "label_assignments": 4218,
+          "seen_label_assignments": 2207,
+          "seen_label_coverage": 0.5232337600758653,
+          "unseen_labels": [
+            "K02.7",
+            "K08.50",
+            "K08.51",
+            "K08.531",
+            "K08.59"
+          ],
+          "records_with_unseen_labels": 2011
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 5,
+      "task": "procedure",
+      "variant": "original",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 19,
+      "families": {
+        "train": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "validation": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ],
+        "test": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 19,
+          "label_assignments": 46000,
+          "seen_label_assignments": 46000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 7,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_EMERG_EVAL",
+            "PROC_I_AND_D",
+            "PROC_PRESCRIBE",
+            "PROC_PULPOTOMY",
+            "PROC_PULP_TEST",
+            "PROC_TEMP_REST"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_CEMENT_RESEAT",
+            "PROC_COMPOSITE",
+            "PROC_CROWN_PREP",
+            "PROC_IMPRESSION",
+            "PROC_OCCLUSAL_ADJ",
+            "PROC_TEMP_CROWN"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    },
+    {
+      "fold": 5,
+      "task": "procedure",
+      "variant": "alias_aware",
+      "full_codebook_labels": 31,
+      "training_supported_labels": 19,
+      "families": {
+        "train": [
+          "P_HYGIENE_RECALL",
+          "P_IMPLANT_FU",
+          "P_ORALSURG_EXT",
+          "P_PED_RECALL",
+          "P_PED_TRAUMA",
+          "P_PERIO_MAINT"
+        ],
+        "validation": [
+          "P_EMERG_ABSCESS",
+          "P_ENDO_CONSULT"
+        ],
+        "test": [
+          "P_PROSTHO_CROWN",
+          "P_RESTORATIVE_CARIES"
+        ]
+      },
+      "family_overlap": 0,
+      "prompt_overlap": 0,
+      "coverage": {
+        "train": {
+          "records": 12000,
+          "unique_labels": 19,
+          "label_assignments": 46000,
+          "seen_label_assignments": 46000,
+          "seen_label_coverage": 1.0,
+          "unseen_labels": [],
+          "records_with_unseen_labels": 0
+        },
+        "validation": {
+          "records": 4000,
+          "unique_labels": 7,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_EMERG_EVAL",
+            "PROC_I_AND_D",
+            "PROC_PRESCRIBE",
+            "PROC_PULPOTOMY",
+            "PROC_PULP_TEST",
+            "PROC_TEMP_REST"
+          ],
+          "records_with_unseen_labels": 4000
+        },
+        "test": {
+          "records": 4000,
+          "unique_labels": 8,
+          "label_assignments": 16000,
+          "seen_label_assignments": 4000,
+          "seen_label_coverage": 0.25,
+          "unseen_labels": [
+            "PROC_CEMENT_RESEAT",
+            "PROC_COMPOSITE",
+            "PROC_CROWN_PREP",
+            "PROC_IMPRESSION",
+            "PROC_OCCLUSAL_ADJ",
+            "PROC_TEMP_CROWN"
+          ],
+          "records_with_unseen_labels": 4000
+        }
+      },
+      "model_input_field": "input_note",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

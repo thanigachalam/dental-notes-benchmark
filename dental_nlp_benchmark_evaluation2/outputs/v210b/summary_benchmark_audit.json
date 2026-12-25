@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "pilot": false,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "configurations": 80,
+  "record_evaluations": 320000,
+  "references": [
+    "summary_SOAP",
+    "llm_summary_note"
+  ],
+  "baselines": [
+    "source_copy",
+    "lead_1",
+    "lead_3",
+    "tfidf_top_3"
+  ],
+  "metrics": [
+    "rouge1",
+    "rouge2",
+    "rougeL"
+  ],
+  "stemming": false,
+  "prediction_sha256": "7a6097d4422389f5b658dc8b2697af8de8a0b9b59daf6d41b6a761e19c5d4383",
+  "scope": "Lexical agreement with synthetic references; not clinical validation."
+}

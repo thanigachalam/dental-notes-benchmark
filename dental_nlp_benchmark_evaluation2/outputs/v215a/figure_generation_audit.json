@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "families": {
+    "F01": "P_EMERG_ABSCESS",
+    "F02": "P_ENDO_CONSULT",
+    "F03": "P_HYGIENE_RECALL",
+    "F04": "P_IMPLANT_FU",
+    "F05": "P_ORALSURG_EXT",
+    "F06": "P_PED_RECALL",
+    "F07": "P_PED_TRAUMA",
+    "F08": "P_PERIO_MAINT",
+    "F09": "P_PROSTHO_CROWN",
+    "F10": "P_RESTORATIVE_CARIES"
+  },
+  "classical_configurations": 80,
+  "clinicalbert_runs": 60,
+  "plot_rows": {
+    "R2-1": 50,
+    "R2-2": 20,
+    "R2-3": 60,
+    "R2-3-summary": 20
+  },
+  "source_sha256": {
+    "../data/Archive/dentalnote_bench_20000_icd10_internalproc_v21_llm_summary_repaired.jsonl": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+    "outputs/v21/family_mapping.csv": "4dc925ed0f8e255f9b5fefa5a9f71a2682770d2e018a869d8ce3718f018313c3",
+    "outputs/v27_1/baseline_results_verified.csv": "706627889ae11c9d1f800e5e380c23c7fa4a0c2601d70b15e7e6a60cc628da69",
+    "outputs/v272/baseline_results_verified.csv": "e26789ed831cf2f751864ccb3103ba2a660e7dcd9b9004d2702955d96f4db8c2",
+    "outputs/v214f/clinicalbert_test_results_verified.csv": "ed1309a87ac9244aa843b0f240fb7a1a27e509440235c1d49bd3fb4600e8ce36",
+    "outputs/v214g/clinicalbert_fold_seed_variability.csv": "b1b8e27cd1411242f1317ef3abf72ae007f0e266a3b99060751f6fa8f460a1d9",
+    "outputs/v23/fold_01_manifest.csv": "18218c940150f71a246294ba22d545b726c8700032dc2da0df410174b22dbb19",
+    "outputs/v23/fold_02_manifest.csv": "edbba16898f58526000039e327d44a132ce3e22ac277e7acb89c938045114c14",
+    "outputs/v23/fold_03_manifest.csv": "437f41a4f38d705e75e04a958b4f699c1e31cd81c6690f2d21b7d53271c7c839",
+    "outputs/v23/fold_04_manifest.csv": "05af3c0abcb141ee0226e881e737f1294c8433fb31066c1dce969b8e76df6b7e",
+    "outputs/v23/fold_05_manifest.csv": "e6a7f3a1c2196b0bc54bb5fd816e1a672688406e5810c062b38029083e9466b0"
+  },
+  "figure_sha256": {
+    "figures_r2/fig_r2_01_family_disjoint_design.pdf": "d8b63a5d8fd18bf407438c4654a508627d27077ce38b8aec1409800652133159",
+    "figures_r2/fig_r2_01_family_disjoint_design.png": "1e82e9b8dc86e2ed1b9864f0e38dac5f131051feb466ae413a29a421c3a065ca",
+    "figures_r2/fig_r2_01_family_disjoint_design.svg": "efc7323fabc480a609edc1d22f6aa565daa6302d734818bc8e47f70bf38c5fa2",
+    "figures_r2/fig_r2_02_masking_comparison.pdf": "82eea08eb034137c49587836f2023a3ca3d2b5d172a3030dd3102622852af051",
+    "figures_r2/fig_r2_02_masking_comparison.png": "3e534db347c6db6d75d4bd5c3148321cfec6b54a3cf933472c4fc619e91c83aa",
+    "figures_r2/fig_r2_02_masking_comparison.svg": "608ae9fbfa560f74a13786451fd5aa6f1e471aed3a61ae8646ca2a6e094a4984",
+    "figures_r2/fig_r2_03_clinicalbert_variability.pdf": "62ca6f519da5d69857afbba9d7d6e4048bf3d199b4d784e81e7908301de1d41b",
+    "figures_r2/fig_r2_03_clinicalbert_variability.png": "f81c4cebbb844083dd08f446744f2533661b8917d3fb8cdf567a46906dd3b9dc",
+    "figures_r2/fig_r2_03_clinicalbert_variability.svg": "c55ef6d98cd6db49a33173c2766b7fc92467c59069f914e59106dd1957692e39"
+  },
+  "matplotlib": "3.11.2",
+  "visual_inspection_completed": false
+}

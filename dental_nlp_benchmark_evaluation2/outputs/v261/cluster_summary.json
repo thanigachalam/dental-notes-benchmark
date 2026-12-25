@@ -1,0 +1,72 @@
+{
+  "scope": "Exact raw text; casefold and whitespace normalization; exact prefix-filtered token trigram set Jaccard join; connected components are transitive, not cliques.",
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "masked_sha256": "66aed20271c9a8f87d24f71a4e7d3a60323334e94ecfbe81bc7f4b58c97f8575",
+  "results": [
+    {
+      "variant": "alias_aware",
+      "method": "exact",
+      "records": 20000,
+      "clusters": 20000,
+      "singletons": 20000,
+      "multi_clusters": 0,
+      "records_in_multi": 0,
+      "largest": 1,
+      "direct_pairs": 0,
+      "cross_family_pairs": 0,
+      "cross_family_clusters": 0
+    },
+    {
+      "variant": "alias_aware",
+      "method": "normalized",
+      "records": 20000,
+      "clusters": 20000,
+      "singletons": 20000,
+      "multi_clusters": 0,
+      "records_in_multi": 0,
+      "largest": 1,
+      "direct_pairs": 0,
+      "cross_family_pairs": 0,
+      "cross_family_clusters": 0
+    },
+    {
+      "variant": "alias_aware",
+      "method": "80",
+      "records": 20000,
+      "clusters": 19941,
+      "singletons": 19884,
+      "multi_clusters": 57,
+      "records_in_multi": 116,
+      "largest": 3,
+      "direct_pairs": 59,
+      "cross_family_pairs": 0,
+      "cross_family_clusters": 0
+    },
+    {
+      "variant": "alias_aware",
+      "method": "90",
+      "records": 20000,
+      "clusters": 19999,
+      "singletons": 19998,
+      "multi_clusters": 1,
+      "records_in_multi": 2,
+      "largest": 2,
+      "direct_pairs": 1,
+      "cross_family_pairs": 0,
+      "cross_family_clusters": 0
+    },
+    {
+      "variant": "alias_aware",
+      "method": "95",
+      "records": 20000,
+      "clusters": 19999,
+      "singletons": 19998,
+      "multi_clusters": 1,
+      "records_in_multi": 2,
+      "largest": 2,
+      "direct_pairs": 1,
+      "cross_family_pairs": 0,
+      "cross_family_clusters": 0
+    }
+  ]
+}

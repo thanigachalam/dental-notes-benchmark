@@ -1,0 +1,166 @@
+    }
+    metrics = list(mapping.get(primary, ["ROUGE_L", "BERTScore"]))
+    if "Entity_F1_tooth" not in metrics:
+        metrics.append("Entity_F1_tooth")
+    return metrics
+
+def assign_annotation(split, expert_counter):
+    if split == "train" and expert_counter["train"] < 1000:
+        expert_counter["train"] += 1
+        return "expert_dentist", "expert", 1
+    if split == "validation" and expert_counter["validation"] < 500:
+        expert_counter["validation"] += 1
+        return "expert_dentist", "expert", 1
+    if split == "test" and expert_counter["test"] < 500:
+        expert_counter["test"] += 1
+        return "expert_dentist", "expert", 1
+    annotator = choose(["synthetic_pipeline","hybrid_dental_review","resident"])
+    source = "synthetic_reviewed" if annotator != "resident" else "hybrid_review"
+    round_num = choose([1,1,2])
+    return annotator, source, round_num
+
+def coverage_checks(rec):
+    note = rec["input_note"].lower()
+    summary = rec["summary_SOAP"].lower()
+    checks = {
+        "note_has_cc": bool(rec["chief_complaint"]),
+        "note_has_findings": bool(rec["findings_text"]),
+        "note_has_followup": rec["follow_up_recommendation"].replace("_"," ") in note or "follow-up" in note or "fu:" in note,
+        "summary_has_dx": any(d["diagnosis_text"].split(",")[0].lower() in summary or d.get("summary_text","").lower() in summary for d in rec["diagnoses"]),
+        "summary_has_plan": any(token in summary for token in ["follow-up", "next step", "plan", "fu"]),
+        "summary_has_tooth": any(f"#{t['tooth_number']}".lower() in summary for t in rec["tooth_level"]),
+    }
+    return checks
+
+def build_record(note_num, split, scenario, expert_counter):
+    tooth = choose(scenario["teeth"])
+    surfaces = choose(scenario["surfaces"])
+    sex = choose(scenario["sexes"])
+    age = choose(scenario["age_groups"])
+    demo = random_demo(age, sex)
+    cc = choose(scenario["chief_complaints"])
+    dx_list = choose(scenario["diagnosis_options"])
+    duration = choose(DURATIONS)
+    injury_mech = choose(INJURY_MECHS)
+    followup = choose(scenario["followups"])
+    finding_sentence = findings_for_scenario(scenario, dx_list, tooth, surfaces)
+    xray = xray_text(scenario, dx_list, tooth)
+    assessment = "; ".join([dx["official_text"] for dx in dx_list])
+    risk_candidates = [r for r in sample_some([r for r in scenario["risk_pool"] if r != "none"], max_k=2)]
+    sdoh_candidates = [r for r in sample_some([r for r in scenario["sdoh_pool"] if r != "none"], max_k=1)]
+    meds = list(dict.fromkeys(choose(MEDICATION_POOL).copy()))
+    allergies = choose(ALLERGY_POOL)
+    if any(pc[0] == "PROC_LOCAL_ANES" for pc in scenario["procedure_templates"]):
+        meds = list(dict.fromkeys(meds + [choose(ANESTHETICS) + " (local anesthetic)"]))
+    if scenario["id"] == "EMERG" and "Amoxicillin" not in meds and random.random() < 0.55:
+        meds.append("Amoxicillin")
+    if scenario["id"] == "IMPLANT" and "Chlorhexidine rinse" not in meds and random.random() < 0.50:
+        meds.append("Chlorhexidine rinse")
+    risk_clause = render_risk_clause(risk_candidates)
+    perc_state = choose(PERC_STATES)
+    note_style = choose(NOTE_STYLE_POOL)
+    summary_style = choose(SUMMARY_STYLE_POOL)
+    perio_desc = choose([
+        "probing depths ranging from 3-6 mm with posterior bleeding on probing",
+        "generalized 4-6 mm pockets and moderate plaque retention",
+        "localized deeper posterior pockets with generalized inflammation"
+    ])
+    input_note = render_note(
+        note_style, demo, cc, tooth, finding_sentence, xray, assessment,
+        followup, risk_clause, perio_desc, injury_mech, choose(CARIES_RISKS),
+        choose(PLAQUE_STATES), perc_state, scenario, meds, scenario["materials"]
+    )
+    # add small realistic variability without breaking core coverage
+    if random.random() < 0.22:
+        input_note += " Patient tolerated the visit well."
+    if random.random() < 0.14:
+        input_note += " Questions were answered and consent/understanding was documented."
+    if scenario["id"] == "PEDTRAUMA" and random.random() < 0.25:
+        input_note = input_note.replace("SUBJECTIVE:", "HISTORY:").replace("OBJECTIVE:", "EXAM:")
+    if scenario["id"] == "RECALL" and has_tag(dx_list, "bruxism") and "nightguard" not in input_note.lower():
+        input_note += " Discussed possible nightguard therapy if symptoms persist."
+    if scenario["id"] == "PEDTRAUMA":
+        input_note = input_note.replace("Chief concern was", f"Following {injury_mech}, the chief concern was")
+    procs = proc_records(scenario, tooth)
+    input_note, procedure_evidence_status, procedure_evidence_notes = add_procedure_evidence(input_note, procs, note_num)
+    diagnoses = [{
+        "diagnosis_code_system": DIAG_SYSTEM,
+        "diagnosis_code": dx["code"],
+        "diagnosis_text": f"{dx['official_text']}, tooth/site #{tooth}",
+        "summary_text": dx["summary_text"],
+        "diagnosis_source_label": dx["tag"],
+    } for dx in dx_list]
+    tooth_level = [{
+        "tooth_number": tooth,
+        "surfaces": normalize_surface_list(surfaces),
+        "findings": make_tooth_findings(dx_list),
+        "prior_restorations": make_prior_restorations(scenario),
+        "procedures_here": procedures_here(procs)
+    }]
+    if scenario["id"] == "PERIO" and random.random() < 0.45:
+        extra_tooth = choose([t for t in scenario["teeth"] if t != tooth])
+        tooth_level.append({
+            "tooth_number": extra_tooth,
+            "surfaces": ["B","L"],
+            "findings": [{"finding_code":"F_BOP","finding_text":"Bleeding on probing"}],
+            "prior_restorations": [],
+            "procedures_here": ["PROC_PERIO_MAINT"]
+        })
+    if scenario["id"] == "PEDTRAUMA" and random.random() < 0.35:
+        adj = choose([t for t in ["7","8","9","10"] if t != tooth])
+        tooth_level.append({
+            "tooth_number": adj,
+            "surfaces": ["facial"],
+            "findings": [{"finding_code":"F_ADJ_TOOTH_STABLE","finding_text":"Adjacent tooth stable"}],
+            "prior_restorations": [],
+            "procedures_here": []
+        })
+    findings_text = f"{assessment} involving tooth/site #{tooth}; {finding_sentence}."
+    if scenario["specialty"] == "periodontics":
+        findings_text += " BOP and periodontal charting were consistent with the documented severity."
+    if scenario["id"] == "IMPLANT":
+        findings_text += " Implant site was assessed for tissue health, stability, and radiographic support."
+    summary = summary_text(summary_style, scenario, demo, cc, tooth, dx_list, procs, followup, finding_sentence)
+    summary = ensure_summary_quality(summary, tooth, dx_list, followup, procs)
+    annotator_type, summary_source, annotation_round = assign_annotation(split, expert_counter)
+
+    rec = {
+        "note_id": f"DN_{note_num:06d}",
+        "version": "v2.1",
+        "split": split,
+        "generation_method": choose(["template_rule_hybrid", "template_llm", "hybrid_prompt_pipeline"]),
+        "source_prompt_id": scenario["prompt_id"] + f"_{random.randint(1,12):02d}",
+        "visit_type": scenario["visit_type"],
+        "specialty": scenario["specialty"],
+        "patient_age_group": age,
+        "patient_sex": sex,
+        "emergency_flag": scenario["emergency_flag"],
+        "diagnosis_code_system": DIAG_SYSTEM,
+        "procedure_code_system": PROC_SYSTEM,
+        "input_note": input_note,
+        "chief_complaint": cc.capitalize() + "." if not cc.endswith(".") else cc,
+        "findings_text": findings_text,
+        "summary_SOAP": summary,
+        "summary_type": "SOAP" if summary_style in ["compact_soap","narrative_clinical"] else "brief_clinical_summary",
+        "summary_source": summary_source,
+        "has_summary": True,
+        "diagnoses": diagnoses,
+        "procedures": procs,
+        "procedure_evidence_status": procedure_evidence_status,
+        "procedure_evidence_notes": procedure_evidence_notes,
+        "tooth_level": tooth_level,
+        "materials_used": list(dict.fromkeys(scenario["materials"] + ([choose(["temporary_cement","hemostatic_agent","bonding_agent"])] if random.random() < 0.22 else []))),
+        "perio_metrics": make_perio_metrics(scenario, dx_list),
+        "risk_factors": risk_candidates,
+        "sdoh_factors": sdoh_candidates,
+        "medications": meds,
+        "allergies": [a["name"] + (f" ({a['reaction']})" if a.get("reaction") else "") for a in allergies],
+        "follow_up_recommendation": followup,
+        "task_tags": list(dict.fromkeys(
+            ["summarization_soap", "multi_label_diagnosis", "procedure_prediction", "visit_type_classification", "tooth_ner"] +
+            (["perio_metric_extraction"] if scenario["specialty"] == "periodontics" else []) +
+            (["trauma_management"] if scenario["id"] == "PEDTRAUMA" else [])
+        )),
+        "primary_task": primary_task_for(scenario),
+        "metrics_recommended": metrics_for(scenario),
+        "annotator_type": annotator_type,

@@ -1,0 +1,24 @@
+{
+  "milestone": "v2.13A.3.1",
+  "execution_completed": true,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "input_hashes": {
+    "outputs/v213a3/procedure_annotation_evidence_PRIVATE.csv": "4612529262637be96168f32ce9605a0e81a3dd9a5369254bb33d89d0540d4461",
+    "outputs/v213a3/additional_narrative_procedures_PRIVATE.csv": "9a3ecbc7e43cd0f7bb428970951c9c73e59fade9f6238c9beb200e9d54db807c"
+  },
+  "sampling_seed": 20261207,
+  "records_scanned": 20000,
+  "annotation_evidence_rows": 78000,
+  "target_evidence_counts": {
+    "AMBIGUOUS_ONLY": 10000,
+    "NO_EXPLICIT_SUPPORT": 6000,
+    "ADDITIONAL_NARRATIVE_CODE": 4064
+  },
+  "investigation_groups": 12,
+  "sampled_evidence_rows": 120,
+  "unique_sampled_records": 120,
+  "sample_per_group_maximum": 10,
+  "clinical_correctness_assessed": false,
+  "manual_context_review_pending": true,
+  "dataset_modified": false
+}

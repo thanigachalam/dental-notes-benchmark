@@ -1,0 +1,62 @@
+{
+  "milestone": "v2.14B.3",
+  "model": "emilyalsentzer/Bio_ClinicalBERT",
+  "model_revision": "d5892b39a4adaed74b92212a44081509db72f87b",
+  "configuration_revision": "d5892b39a4adaed74b92212a44081509db72f87b",
+  "weights_revision": "3c22c28ae9c1619228e31dc7630645fee6081c98",
+  "single_repository_revision": false,
+  "model_directory": "models/Bio_ClinicalBERT_R2",
+  "model_files": {
+    "config.json": {
+      "sha256": "4a470c65801cab55fc1cc5854aa2bfebc18428ac1989777e9acefc5a9f0c1444",
+      "bytes": 385
+    },
+    "model.safetensors": {
+      "sha256": "8be68051587eb0bcf04fc8e0853c703a088f8aec9bbf54336a9bd899599494ed",
+      "bytes": 435755888
+    },
+    "vocab.txt": {
+      "sha256": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+      "bytes": 213450
+    }
+  },
+  "python": "3.12.3",
+  "torch": "2.6.0+cu126",
+  "transformers": "4.57.6",
+  "torch_cuda": "12.6",
+  "gpu": "NVIDIA L4",
+  "cuda_available": true,
+  "bf16_supported": true,
+  "bf16_forward_passed": true,
+  "offline_model_load": true,
+  "model_hidden_size": 768,
+  "model_parameters": 108310272,
+  "tokenizer_vocab_size": 28996,
+  "mask_token": "[MASK]",
+  "mask_token_id": 103,
+  "mask_tokenization": [
+    "[MASK]"
+  ],
+  "output_shape": [
+    3,
+    9,
+    768
+  ],
+  "model_loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [
+      "cls.predictions.bias",
+      "cls.predictions.transform.LayerNorm.bias",
+      "cls.predictions.transform.LayerNorm.weight",
+      "cls.predictions.transform.dense.bias",
+      "cls.predictions.transform.dense.weight",
+      "cls.seq_relationship.bias",
+      "cls.seq_relationship.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "finite_model_output": true,
+  "elapsed_seconds": 0.991,
+  "passed": true
+}

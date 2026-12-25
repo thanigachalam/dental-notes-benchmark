@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "unique_dataset_records": 20000,
+  "entity_evaluations_verified": 600000,
+  "target_comparisons_verified": 1800000,
+  "preservation_rows_verified": 1980,
+  "screening_rows_verified": 660,
+  "overall_preservation_rows_verified": 90,
+  "overall_screening_rows_verified": 30,
+  "pilot_entity_evaluations_reconciled": 3000,
+  "repaired_records": 2209,
+  "retried_records": 4120,
+  "archive_sha256": "4137777f9ab4d9ccc3d6f7e65b24b4ab2b681ef4e154548d547306badb2b2e57",
+  "scope": "Independent aggregation from archived entity sets. Does not independently validate entity extraction from raw text or clinical correctness."
+}

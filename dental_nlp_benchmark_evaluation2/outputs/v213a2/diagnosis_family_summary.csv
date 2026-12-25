@@ -1,0 +1,11 @@
+family,records,diagnosis_annotations,narrative_supported,supplementary_only,ambiguous_only,no_explicit_source_support,additional_narrative_codes,concise_missing_codes,expanded_missing_codes,records_with_source_gap,records_with_ambiguity,records_with_additional_codes,records_with_concise_gap,records_with_expanded_gap,narrative_exact_match
+P_EMERG_ABSCESS,2000,2286,2286,0,0,0,0,0,203,0,0,0,0,202,2000
+P_ENDO_CONSULT,2000,2642,2642,0,0,0,0,0,45,0,0,0,0,38,2000
+P_HYGIENE_RECALL,2000,2294,2294,0,0,0,0,0,397,0,0,0,0,342,2000
+P_IMPLANT_FU,2000,2000,2000,0,0,0,0,0,925,0,0,0,0,925,2000
+P_ORALSURG_EXT,2000,2000,2000,0,0,0,0,0,206,0,0,0,0,206,2000
+P_PED_RECALL,2000,2278,2278,0,0,0,0,0,924,0,0,0,0,874,2000
+P_PED_TRAUMA,2000,3008,3008,0,0,0,0,0,1671,0,0,0,0,1157,2000
+P_PERIO_MAINT,2000,2202,2202,0,0,0,0,0,392,0,0,0,0,378,2000
+P_PROSTHO_CROWN,2000,2000,2000,0,0,0,0,0,312,0,0,0,0,312,2000
+P_RESTORATIVE_CARIES,2000,2218,2218,0,0,0,0,0,993,0,0,0,0,908,2000

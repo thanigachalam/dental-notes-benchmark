@@ -1,0 +1,41 @@
+{
+  "scope": "Unicode word tokens; casefolded; within-note 50-token MATTR averaged over eligible notes; ngrams never cross note boundaries",
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "masked_sha256": "66aed20271c9a8f87d24f71a4e7d3a60323334e94ecfbe81bc7f4b58c97f8575",
+  "overall": [
+    {
+      "variant": "alias_aware",
+      "family": "ALL",
+      "records": 20000,
+      "tokens": 1791755,
+      "vocabulary": 727,
+      "ttr": 0.00040574743756819433,
+      "mean_length": 89.58775,
+      "median_length": 88.0,
+      "sd_length": 13.204851378849366,
+      "p05": 71.0,
+      "p95": 113.0,
+      "unique_bigrams": 4418,
+      "unique_trigrams": 12772,
+      "mattr50": 0.8611692040109872,
+      "mattr_eligible": 20000
+    },
+    {
+      "variant": "alias_aware_without_placeholder",
+      "family": "ALL",
+      "records": 20000,
+      "tokens": 1673991,
+      "vocabulary": 726,
+      "ttr": 0.00043369408796104636,
+      "mean_length": 83.69955,
+      "median_length": 81.0,
+      "sd_length": 13.029350705138764,
+      "p05": 65.0,
+      "p95": 107.0,
+      "unique_bigrams": 4447,
+      "unique_trigrams": 12875,
+      "mattr50": 0.8711479439667431,
+      "mattr_eligible": 20000
+    }
+  ]
+}

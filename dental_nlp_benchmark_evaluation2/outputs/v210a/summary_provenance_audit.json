@@ -1,0 +1,74 @@
+{
+  "audit_execution_passed": true,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "base_dataset_sha256": "6e7b2afb7a0f96161fdda5e50d9b7d09ec0eeb14dca9de7dc7afcdf496724a6f",
+  "record_counts": {
+    "records": 20000,
+    "summary_SOAP_available": 20000,
+    "llm_summary_note_available": 20000,
+    "both_summaries_available": 20000
+  },
+  "summary_field_types": {
+    "summary_SOAP": {
+      "str": 20000
+    },
+    "llm_summary_note": {
+      "str": 20000
+    }
+  },
+  "base_repaired_changes": {
+    "llm_summary_note_changed": 20000,
+    "llm_summary_note_added": 20000,
+    "llm_summary_source_changed": 20000,
+    "llm_summary_model_changed": 20000,
+    "llm_summary_provider_changed": 20000,
+    "llm_summary_prompt_version_changed": 20000,
+    "llm_summary_style_changed": 20000,
+    "llm_summary_validation_status_changed": 20000,
+    "llm_summary_validation_errors_changed": 20000,
+    "llm_summary_risk_flags_changed": 20000
+  },
+  "length_statistics": {
+    "input_note": {
+      "count": 20000,
+      "min": 68,
+      "max": 158,
+      "mean": 100.5159,
+      "median": 98.0,
+      "std": 14.187351662308227
+    },
+    "summary_SOAP": {
+      "count": 20000,
+      "min": 28,
+      "max": 69,
+      "mean": 45.14965,
+      "median": 45.0,
+      "std": 8.624532154122912
+    },
+    "llm_summary_note": {
+      "count": 20000,
+      "min": 88,
+      "max": 231,
+      "mean": 143.2647,
+      "median": 142.0,
+      "std": 17.946490852252982
+    },
+    "soap_compression_ratio": {
+      "count": 20000,
+      "min": 0.2265625,
+      "max": 0.7530864197530864,
+      "mean": 0.4566700839189655,
+      "median": 0.4470588235294118,
+      "std": 0.10241413239728128
+    },
+    "llm_compression_ratio": {
+      "count": 20000,
+      "min": 0.8487394957983193,
+      "max": 2.4698795180722892,
+      "mean": 1.444833279959461,
+      "median": 1.4306335204490779,
+      "std": 0.22123649100407458
+    }
+  },
+  "scope": "Descriptive summary completeness, provenance and version comparison; not clinical validation."
+}

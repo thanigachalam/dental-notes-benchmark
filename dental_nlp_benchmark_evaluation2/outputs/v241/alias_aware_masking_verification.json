@@ -1,0 +1,28 @@
+{
+  "milestone": "v2.4.2",
+  "passed": true,
+  "counts": {
+    "records_verified": 20000,
+    "replacements_verified": 6000,
+    "unchanged_records": 16000,
+    "tooth_prediction_invariance": 20000,
+    "changed_records": 4000
+  },
+  "changed_records_by_family": {
+    "P_PED_RECALL": 2000,
+    "P_HYGIENE_RECALL": 2000
+  },
+  "record_id_alignment_verified": true,
+  "record_order_verified": true,
+  "unexpected_text_changes": 0,
+  "residual_target_aliases": 0,
+  "tooth_prediction_changes": 0,
+  "independent_transformation_verified": true,
+  "comprehensive_leakage_elimination": false,
+  "clinical_correctness_assessed": false,
+  "input_hashes": {
+    "../data/Archive/dentalnote_bench_20000_icd10_internalproc_v21_llm_summary_repaired.jsonl": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+    "outputs/v24/masked_inputs.jsonl": "82a678a40d282a3e6a551dccd3f3d7d81d635dbaad4881652ee2b99f00609240",
+    "outputs/v241/masked_inputs_alias_aware.jsonl": "66aed20271c9a8f87d24f71a4e7d3a60323334e94ecfbe81bc7f4b58c97f8575"
+  }
+}

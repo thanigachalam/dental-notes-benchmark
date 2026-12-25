@@ -1,0 +1,56 @@
+def summary_text(style, scenario, demo, cc, tooth, dx_list, procs, followup, finding_sentence):
+    dx_text = "; ".join([d["summary_text"] for d in dx_list])
+    proc_short = ", ".join([p["procedure_text"].split(",")[0] for p in procs[:3]])
+    age_demo = demo.replace("-year-old ", " ").replace("female", "F").replace("male", "M")
+    if style == "compact_soap":
+        return (
+            f"S: {demo.capitalize()} seen for {scenario['visit_type'].replace('_',' ')} visit with complaint of {cc}. "
+            f"O: Tooth/site #{tooth} showed {finding_sentence}. "
+            f"A: {dx_text}, tooth/site #{tooth}. "
+            f"P: {proc_short} completed; follow-up {followup.replace('_',' ')}."
+        )
+    if style == "narrative_clinical":
+        return (
+            f"{demo.capitalize()} presented for {scenario['visit_type'].replace('_',' ')} care involving tooth/site #{tooth}. "
+            f"Exam was consistent with {dx_text} and notable for {finding_sentence}. "
+            f"Management today included {proc_short.lower()}. "
+            f"Plan is {followup.replace('_',' ')}."
+        )
+    if style == "billing_oriented":
+        return (
+            f"Encounter summary: {scenario['visit_type'].replace('_',' ')} visit, tooth/site #{tooth}. "
+            f"Diagnoses: {dx_text}. Procedures rendered: {proc_short}. "
+            f"Clinical findings included {finding_sentence}. "
+            f"Disposition/follow-up: {followup.replace('_',' ')}."
+        )
+    if style == "handoff_brief":
+        return (
+            f"{age_demo} dental handoff: #{tooth} with {finding_sentence}. "
+            f"Dx {dx_text}. Tx today {proc_short.lower()}. "
+            f"Next step: {followup.replace('_',' ')}."
+        )
+    raise ValueError(style)
+
+def ensure_summary_quality(summary, tooth, dx_list, followup, procs):
+    dx_terms = [d["summary_text"].lower() for d in dx_list]
+    if not any(term in summary.lower() for term in dx_terms):
+        summary += f" Diagnosis: {dx_list[0]['summary_text']}, tooth/site #{tooth}."
+    proc_terms = [p["procedure_text"].split(",")[0].lower() for p in procs[:2]]
+    if not any(term in summary.lower() for term in proc_terms):
+        summary += f" Management included {procs[0]['procedure_text'].split(',')[0].lower()}."
+    if "follow-up" not in summary.lower() and "next step" not in summary.lower() and "plan" not in summary.lower():
+        summary += f" Follow-up: {followup.replace('_',' ')}."
+    if f"#{tooth}" not in summary:
+        summary += f" Tooth/site #{tooth}."
+    summary = re.sub(r"\s+", " ", summary).strip()
+    return summary
+
+def primary_task_for(scenario):
+    mapping = {
+        "restorative":"summarization_soap",
+        "perio_maintenance":"perio_metric_extraction",
+        "endo_consult":"multi_label_diagnosis",
+        "emergency":"summarization_soap",
+        "pediatric_recall":"procedure_prediction",
+        "implant_followup":"visit_type_classification",
+        "oral_surgery":"procedure_prediction",

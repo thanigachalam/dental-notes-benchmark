@@ -1,0 +1,14 @@
+465:    [{"name":"penicillin","reaction":"rash"}],
+471:    ["Ibuprofen"],
+472:    ["Acetaminophen"],
+475:    ["Amoxicillin"],
+477:    ["Ibuprofen", "Acetaminophen"],
+1004:            f"PLAN: {proc_hint} Materials: {material_text}. Medications reviewed/prescribed: {med_text}. Follow-up: {followup.replace('_',' ')}."
+1039:            f"Plan: {proc_hint} Medications: {med_text}. Follow-up is {followup.replace('_',' ')}."
+1171:    allergies = choose(ALLERGY_POOL)
+1174:    if scenario["id"] == "EMERG" and "Amoxicillin" not in meds and random.random() < 0.55:
+1175:        meds.append("Amoxicillin")
+1273:        "risk_factors": risk_candidates,
+1274:        "sdoh_factors": sdoh_candidates,
+1275:        "medications": meds,
+1276:        "allergies": [a["name"] + (f" ({a['reaction']})" if a.get("reaction") else "") for a in allergies],

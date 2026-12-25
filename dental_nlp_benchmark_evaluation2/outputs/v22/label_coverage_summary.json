@@ -1,0 +1,14 @@
+{
+  "diagnosis": {
+    "unique_labels": 49,
+    "expected_historical_labels": 49,
+    "empty_records": 0,
+    "exclusive_labels": 32
+  },
+  "procedure": {
+    "unique_labels": 31,
+    "expected_historical_labels": 31,
+    "empty_records": 0,
+    "exclusive_labels": 26
+  }
+}

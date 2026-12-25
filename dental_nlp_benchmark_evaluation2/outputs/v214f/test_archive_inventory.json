@@ -1,0 +1,431 @@
+{
+  "milestone": "v2.14F.1",
+  "runs_verified": 60,
+  "prediction_records_verified": 240000,
+  "duplicate_ids_within_runs": 0,
+  "metric_recomputation_completed": false,
+  "test_membership_verified": false,
+  "passed": true,
+  "results": [
+    {
+      "run_id": "fold01_diagnosis_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "a0e43a3ad2f13a06ff66890f40dbc9c9a2c24ccc249fe4d0b5c15d1fa939f747",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_diagnosis_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "803e0985a23a0a6072e364aa9b8e3def6fc5f98605e5adb6200d0fca55e5e1cd",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_diagnosis_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "445eef60ff94cd228f2d559d168ac99eeef8b6c9d7ddf3978b9103e0d3d089a1",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_diagnosis_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "f34d8eabd77ffe7fb1e674bfcd171128ffd764f13b8b6a6fcb63e2b5cf9ed999",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_diagnosis_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "cc39f587c3bec4875297a873a93a1225bb8e66243074cdc1302d0b9321d9a1b7",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_diagnosis_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "cf75b2e7bfd5cf9f811c88b6b08ac0e9edb1686446ba70fd0117e6c569c606cb",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_procedure_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "f583c89959f05f1c166f9250e6de037b2ec7b65d418b04093065ad26efba8a3f",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_procedure_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "d56b01474ccfb8c38ab9c2b5a1534dd466a24a0bc886cccfb3b1a359804eab8e",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_procedure_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "7ac26ab074fd815e6a9527d30722c10808af204f16a95fd652c09bfb028038e2",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_procedure_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "f4d525d818b5cf2f008f14576db29e6c8053b3d0b229159534db3ce60e19dd28",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_procedure_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "15cdf9b9a031c0ef0eaa402936fb3a714372510305aba2607a181a06c6c23ec1",
+      "passed": true
+    },
+    {
+      "run_id": "fold01_procedure_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "57e890eabf91bb904de4f3abaaaddb4214af8b8908cc80b12101afb381ab7b78",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_diagnosis_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "710256575a2c95a7ea75c8aee1ef5e8f8243063f709b7140fab3cd4fbcd5ed70",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_diagnosis_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "e01436b951de9153659c28659bbc01af5bdcdea5c30f9a49c3baecc302682a8d",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_diagnosis_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "bcc6e75bb91a870696e7abbb3deebb29dcc9cb8e0a6b9a18b7fab26b16822bf6",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_diagnosis_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "0c86fc88939f9b186e8b02e93490439084dea938fb4e6f3ad7ec775944f11564",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_diagnosis_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "a9e7b5cfacd15bf4772d3665b811b30bfef2f664f72cf662d863c6bede91b74f",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_diagnosis_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "138e18fd71088a95a63bc2482c297f88fad9d78a3fcdaffcd9e8f3d51e7d4f9f",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_procedure_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "079f3273155d34698ff1bf24db08416bcb7a79091694fd05645bc0d8040c9338",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_procedure_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "d8f2567e706efc0b18841e649698fa32852ec9c0083b683f86bc4416ab825820",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_procedure_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "8ceb26178cbd7badd302e5dd7c47e5914369b57a5b19da56d8a323939d77bae3",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_procedure_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "b4633401f6cf6c4296535b3268a5d4372d3b43b053a85692f8d438538df081cd",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_procedure_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "d1ca6717482e105a29c9342c70d309686bf6fc6509fe1aa55d53cc1ff8ad2b6c",
+      "passed": true
+    },
+    {
+      "run_id": "fold02_procedure_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "d669bae9b0176d24fe0c94664eb01cc79a1f9b74bcebc81f31963c3b4cff9848",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_diagnosis_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "56a3712bba08fa9306ed9544cb91ad699b71c571c0fb40469da2c25f21ef8d21",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_diagnosis_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "32404b9051d5310394496fa8463de7a6083c80282cc5f61c2c34a8147ab93c47",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_diagnosis_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "ea3cd016229410556ba8480613dfac8c386d536362a670aaa86bcd6904810856",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_diagnosis_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "f5ccc5fbacbed359f74ba28557bbdaece91324cdca1ffa1b3106b2ac8bed7a25",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_diagnosis_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "fe6b2a342e7114bc789655670b1aaa028c5e3a6748ad4eec306837e89c111e4d",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_diagnosis_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "2490c10ea4350c3a31d292a105a73ac5a3c1d79acdc857e33ac07246bc503384",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_procedure_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "f5e9b8d2716b4e9647f639b51c2e8c3ddd758ea311bc088510ea2736c602b5ca",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_procedure_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "a1fe2515bf65b837dc43464476916e9688614013b6e92eada49bbb6d9907eea2",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_procedure_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "b52c7139fd5f6af8f7aa794de9b24b528caf03172772da2a7850b50d7637a288",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_procedure_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "a47db88f5f2fb4795e38a0348e5ff00c9925f10f06a14519dbfdc10cb8f67fb3",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_procedure_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "47f5bef81dcd9f661a9827d882eda051c7068e6642d0746adabcae9cbdc42aba",
+      "passed": true
+    },
+    {
+      "run_id": "fold03_procedure_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "0507899db5a5f9d133d8ec2c15394ae33a746a68da7aa9ce9b7a82f15837c671",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_diagnosis_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "bbdbfd6a3b098f26866c842e92a37f91a78fec7233e040b18da610c6825346bc",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_diagnosis_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "f767044f5f168f8129359182f57f4cef7986734b08347bb54453aa88e325ac37",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_diagnosis_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "f86f46306637d4f7f44cebe757e68f47a955d2a459737bfed19569304d61c548",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_diagnosis_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "d941e325660bd14e5d3a1131bffde552878e96fb46415f5dfce6f55d057d12f8",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_diagnosis_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "d00e4b7d029d8a812b46f1d8014663dfe3547303b17986f6763a9d2843b632e1",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_diagnosis_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "45f9a9125ee43ad016fe4a1d0b15ad84c2f628e79f58a1b9341eada90e0c5c79",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_procedure_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "61b1f3a103ce2904c587b6705195ae6b0df5edec6930f7707e2331372fc6aead",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_procedure_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "4253ed45950c0c4c22198c6b5b934033d7c78d47b0f785aeb7d1ae50d77c210b",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_procedure_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "174410da808b508bc5dc93b2fe748e9c89d44558000fcf6f75e54ea8441927ba",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_procedure_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "6b99dfed0e636855d9f95303ad6d4d7d2c77b6f14f847aba07853dba60ba57d7",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_procedure_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "9feb875144ad54bdfde90b5aa8e644d82c09d1d522eb8e9b2e5126f36aa3f83e",
+      "passed": true
+    },
+    {
+      "run_id": "fold04_procedure_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "ddc10766c5b6b14808d6fc1bfcbb3ac20760e4eabdf9ab1acfe32c8b447b6cf1",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_diagnosis_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "d261e1b13c72176243ede5f2e901fbdff1c12272a890ba11258a8bf15b702c1d",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_diagnosis_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "25734ad73c11e36874fcb281d62dcb50a7a8a555ed648dd08d30ff29c5c1597b",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_diagnosis_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "9d2337e96a55ebe5ae4c7f43b9d4c94d34e7707f71b9bdb0833e018aa4486060",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_diagnosis_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "fd955ef2bc563c09d78c8fe3a2088b18051ed24699d09ec68abe4ee2ca0c55bf",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_diagnosis_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "e9b94413fc155782893f84590e2db5c00a31758d6f3f168f6cd002677da9e33a",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_diagnosis_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "4a985484447554dae3722e17638ee5d79bddca804e5852497aa8da6811664822",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_procedure_alias_aware_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "2e508a54ae62e051e1b041530a60211758e2cefd6b7e094dd0faa2f170897525",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_procedure_alias_aware_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "df7b2b2ecb4231988fde0b7159ceb809a880f4aa7b96a5c51f3699acc36be07a",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_procedure_alias_aware_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "0cc8b890a3fc1a7424c09b239055cf4eee03a0b18df5c431de00c4b61d58643a",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_procedure_original_seed123",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "cbd8f9514051d8bd99502ca7d6a7123598eab0de57c6612c8b1c2c4c337da8c3",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_procedure_original_seed2026",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "457950faaa26ea3142835f68e479ed8dc1adc0e94296221768969364908ca392",
+      "passed": true
+    },
+    {
+      "run_id": "fold05_procedure_original_seed42",
+      "records": 4000,
+      "unique_note_ids": 4000,
+      "archive_sha256": "9f177aa46169c46f8b93bea60b7668762128286514616264672e5f5d32fa9e7f",
+      "passed": true
+    }
+  ]
+}

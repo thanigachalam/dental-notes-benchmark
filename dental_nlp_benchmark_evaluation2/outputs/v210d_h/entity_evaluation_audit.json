@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "pilot": false,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "masked_sha256": "82a678a40d282a3e6a551dccd3f3d7d81d635dbaad4881652ee2b99f00609240",
+  "prediction_archive_sha256": "7a6097d4422389f5b658dc8b2697af8de8a0b9b59daf6d41b6a761e19c5d4383",
+  "dataset_records_evaluated": 20000,
+  "archive_records_scanned": 320000,
+  "existing_summary_instances": 40000,
+  "unique_baseline_instances": 160000,
+  "total_instances": 200000,
+  "entity_category_evaluations": 600000,
+  "target_comparisons": 1800000,
+  "preservation_result_rows": 1980,
+  "screening_result_rows": 660,
+  "entity_evidence_sha256": "4137777f9ab4d9ccc3d6f7e65b24b4ab2b681ef4e154548d547306badb2b2e57",
+  "scope": "Lexical entity-set alignment only. No assertion of clinical correctness, negation handling, factual entailment or confirmed hallucination."
+}

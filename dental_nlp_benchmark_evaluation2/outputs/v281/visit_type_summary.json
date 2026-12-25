@@ -1,0 +1,109 @@
+{
+  "configurations": 15,
+  "dataset_sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35",
+  "masked_sha256": "66aed20271c9a8f87d24f71a4e7d3a60323334e94ecfbe81bc7f4b58c97f8575",
+  "summary": [
+    {
+      "variant": "alias_aware",
+      "method": "majority",
+      "accuracy": {
+        "mean": 0.2,
+        "sd": 0.27386127875258304,
+        "eligible_folds": 5
+      },
+      "micro_f1": {
+        "mean": 0.2,
+        "sd": 0.27386127875258304,
+        "eligible_folds": 5
+      },
+      "macro_f1": {
+        "mean": 0.029629629629629627,
+        "sd": 0.04057204129667897,
+        "eligible_folds": 5
+      },
+      "test_supported_macro_f1": {
+        "mean": 0.13333333333333333,
+        "sd": 0.18257418583505536,
+        "eligible_folds": 5
+      },
+      "coverage": {
+        "mean": 0.2,
+        "sd": 0.27386127875258304,
+        "eligible_folds": 5
+      },
+      "seen_accuracy": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "eligible_folds": 2
+      }
+    },
+    {
+      "variant": "alias_aware",
+      "method": "logistic",
+      "accuracy": {
+        "mean": 0.1676,
+        "sd": 0.22958397156596103,
+        "eligible_folds": 5
+      },
+      "micro_f1": {
+        "mean": 0.1676,
+        "sd": 0.22958397156596103,
+        "eligible_folds": 5
+      },
+      "macro_f1": {
+        "mean": 0.04052250431560776,
+        "sd": 0.05549404166897905,
+        "eligible_folds": 5
+      },
+      "test_supported_macro_f1": {
+        "mean": 0.18235126942023494,
+        "sd": 0.24972318751040573,
+        "eligible_folds": 5
+      },
+      "coverage": {
+        "mean": 0.2,
+        "sd": 0.27386127875258304,
+        "eligible_folds": 5
+      },
+      "seen_accuracy": {
+        "mean": 0.838,
+        "sd": 0.025455844122715735,
+        "eligible_folds": 2
+      }
+    },
+    {
+      "variant": "alias_aware",
+      "method": "svm",
+      "accuracy": {
+        "mean": 0.196,
+        "sd": 0.26845134568483725,
+        "eligible_folds": 5
+      },
+      "micro_f1": {
+        "mean": 0.196,
+        "sd": 0.26845134568483725,
+        "eligible_folds": 5
+      },
+      "macro_f1": {
+        "mean": 0.04399220101448941,
+        "sd": 0.060242656250543425,
+        "eligible_folds": 5
+      },
+      "test_supported_macro_f1": {
+        "mean": 0.19796490456520235,
+        "sd": 0.27109195312744544,
+        "eligible_folds": 5
+      },
+      "coverage": {
+        "mean": 0.2,
+        "sd": 0.27386127875258304,
+        "eligible_folds": 5
+      },
+      "seen_accuracy": {
+        "mean": 0.98,
+        "sd": 0.024041630560342638,
+        "eligible_folds": 2
+      }
+    }
+  ]
+}

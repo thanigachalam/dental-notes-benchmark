@@ -1,0 +1,117 @@
+{
+  "version": "v2.14C.1",
+  "status": "pilot_candidate",
+  "model": {
+    "name": "emilyalsentzer/Bio_ClinicalBERT",
+    "directory": "models/Bio_ClinicalBERT_R2",
+    "configuration_revision": "d5892b39a4adaed74b92212a44081509db72f87b",
+    "weights_revision": "3c22c28ae9c1619228e31dc7630645fee6081c98",
+    "files": {
+      "config.json": {
+        "sha256": "4a470c65801cab55fc1cc5854aa2bfebc18428ac1989777e9acefc5a9f0c1444",
+        "bytes": 385
+      },
+      "model.safetensors": {
+        "sha256": "8be68051587eb0bcf04fc8e0853c703a088f8aec9bbf54336a9bd899599494ed",
+        "bytes": 435755888
+      },
+      "vocab.txt": {
+        "sha256": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+        "bytes": 213450
+      }
+    },
+    "offline_only": true
+  },
+  "datasets": {
+    "original": {
+      "path": "../data/Archive/dentalnote_bench_20000_icd10_internalproc_v21_llm_summary_repaired.jsonl",
+      "sha256": "038f98a264c3cf7a833ea63733b3f2ef03604ca9a78b76672a109f0927913f35"
+    },
+    "alias_aware": {
+      "path": "outputs/v241/masked_inputs_alias_aware.jsonl",
+      "sha256": "66aed20271c9a8f87d24f71a4e7d3a60323334e94ecfbe81bc7f4b58c97f8575"
+    }
+  },
+  "codebooks": {
+    "diagnosis": "../codebooks/icd10_cm_diagnosis_mappings_v21.csv",
+    "procedure": "../codebooks/internal_procedure_code_definitions_v21.csv"
+  },
+  "training": {
+    "max_length": 256,
+    "dynamic_padding": true,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "gradient_accumulation_steps": 1,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "optimizer": "AdamW",
+    "loss": "BCEWithLogitsLoss",
+    "precision": "bf16",
+    "num_workers": 0,
+    "seeds": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "evaluation": {
+    "selection_metric": "validation_micro_f1",
+    "threshold_candidates": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "threshold_tie_break": "closest_to_0.5_then_lower",
+    "epoch_tie_break": "earliest_epoch",
+    "model_label_vocabulary": "training_supported",
+    "evaluation_scopes": [
+      "all",
+      "seen",
+      "test_supported",
+      "seen_test_supported"
+    ],
+    "test_tuning_allowed": false,
+    "zero_division": 0,
+    "prediction_archive_required": true
+  },
+  "expected_records": {
+    "train": 12000,
+    "validation": 4000,
+    "test": 4000
+  },
+  "folds": {
+    "1": {
+      "path": "outputs/v23/fold_01_manifest.csv",
+      "sha256": "18218c940150f71a246294ba22d545b726c8700032dc2da0df410174b22dbb19"
+    },
+    "2": {
+      "path": "outputs/v23/fold_02_manifest.csv",
+      "sha256": "edbba16898f58526000039e327d44a132ce3e22ac277e7acb89c938045114c14"
+    },
+    "3": {
+      "path": "outputs/v23/fold_03_manifest.csv",
+      "sha256": "437f41a4f38d705e75e04a958b4f699c1e31cd81c6690f2d21b7d53271c7c839"
+    },
+    "4": {
+      "path": "outputs/v23/fold_04_manifest.csv",
+      "sha256": "05af3c0abcb141ee0226e881e737f1294c8433fb31066c1dce969b8e76df6b7e"
+    },
+    "5": {
+      "path": "outputs/v23/fold_05_manifest.csv",
+      "sha256": "e6a7f3a1c2196b0bc54bb5fd816e1a672688406e5810c062b38029083e9466b0"
+    }
+  },
+  "codebook_sha256": {
+    "diagnosis": "f0aff763e6bf94ce49c132f943e0e94333eb41e448d71ca2d1f323e12464b167",
+    "procedure": "e54a3b5ae82946032ccc22a6356f60ec84ca641ea33ee092d6e8105d2a828e96"
+  }
+}

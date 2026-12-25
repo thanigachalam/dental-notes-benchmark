@@ -1,0 +1,13 @@
+{
+  "milestone": "v2.14G",
+  "source_sha256": "ed1309a87ac9244aa843b0f240fb7a1a27e509440235c1d49bd3fb4600e8ce36",
+  "verified_input_rows": 240,
+  "summary_rows": 112,
+  "fold_variability_rows": 560,
+  "masking_comparison_rows": 56,
+  "primary_scope": "all",
+  "statistical_significance_claimed": false,
+  "additional_training": false,
+  "additional_inference": false,
+  "passed": true
+}

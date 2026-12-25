@@ -1,0 +1,4 @@
+alias,procedure_code,original_records,masked_records,original_occurrences,masked_occurrences,net_occurrence_reduction_percent
+Adult prophylaxis,PROC_PROPHY,2000,2000,2000,2000,0.0
+Child prophylaxis,PROC_PROPHY,2000,2000,2000,2000,0.0
+Topical fluoride,PROC_FLUORIDE,4000,2000,4000,2000,50.0
