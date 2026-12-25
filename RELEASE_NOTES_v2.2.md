@@ -1,6 +1,6 @@
 # Release notes — v2.2 (R2 benchmark evaluation)
 
-**Status:** Release candidate; technical evaluation completed. Public package inventory and integrity verification are pending.
+**Status:** Release candidate; technical evaluation completed.
 
 **Dataset:** Synthetic Dental Clinical Notes Dataset for Dental NLP Benchmarking (SDCN-DNLP), dataset version v2.1. This is an evaluation-software release, not a new dataset release.
 
