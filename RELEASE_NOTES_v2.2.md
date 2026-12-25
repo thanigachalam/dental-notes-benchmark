@@ -1,6 +1,6 @@
 # Release notes — v2.2 (R2 benchmark evaluation)
 
-**Status:** Release candidate; technical evaluation completed.
+**Status: Released; technical evaluation and public-package integrity verification completed.
 
 **Dataset:** Synthetic Dental Clinical Notes Dataset for Dental NLP Benchmarking (SDCN-DNLP), dataset version v2.1. This is an evaluation-software release, not a new dataset release.
 
@@ -34,7 +34,7 @@ The historical TF-IDF internal procedure-code macro-F1 values are retained at 1.
 
 IEEE DataPort hosts the complete dataset and supporting scripts and documentation. GitHub hosts supporting codebooks, scripts and documentation; the dataset records are distributed exclusively through IEEE DataPort.
 
-The intended GitHub release contains evaluation source code, configurations, dependency requirements, runbooks, unit tests, selected aggregate results, publication figures and public reproducibility checks. Only artifacts actually included in the final package should appear in its release-file checksum manifest. Expected source dataset and derived-input hashes can be documented separately for local reproducibility.
+The GitHub R2 release contains evaluation source code, configurations, dependency requirements, runbooks, unit tests, selected aggregate results, publication figures and public reproducibility checks. The release-file checksum manifest covers the included R2 artifacts, excluding the manifest itself. Expected source dataset and derived-input hashes are documented separately for local reproducibility.
 
 Raw dataset records, derived masked note corpora, private review workbooks, record-level private prediction archives, model weights/checkpoints, virtual environments and internal execution logs are excluded from the public GitHub package.
 
@@ -42,18 +42,20 @@ Raw dataset records, derived masked note corpora, private review workbooks, reco
 
 - The underlying dataset, generator outputs and existing R1 reference results are unchanged by this evaluation release.
 - The benchmarks concern synthetic English-language notes and bounded diagnosis and internal procedure label sets. They do not establish external clinical generalization or readiness for clinical deployment.
-- The historical clinician assessment remains separate from the computational benchmarks. No completed new clinical adjudication or clinical-validation result is claimed by this release candidate.
+- Clinician assessments are reported separately from the computational benchmarks. This evaluation-software release does not include private clinician review records or establish external clinical validity.
 
 ## Prior release
 
-The v2.1 release notes remain available as the historical dataset and evaluation release record: [RELEASE_NOTES_v2.1.md](RELEASE_NOTES_v2.1.md).
+The historical v2.1 release notes remain available:
+[RELEASE_NOTES_v2.1.md](https://github.com/thanigachalam/dental-notes-benchmark/blob/v2.2/RELEASE_NOTES_v2.1.md).
 
 ## Release Integrity
 
-All 277 public R2 package file checksums were successfully
-verified, including staged Git content and a fresh local
-Git clone.
+## Release integrity
 
-The original v2.1 dataset remains unchanged and is available
-through IEEE DataPort. GitHub hosts the supporting evaluation
-scripts, documentation, figures, and selected benchmark results.
+All 277 public R2 package file checksums were successfully
+verified against the local package, staged Git content,
+and a fresh local Git clone.
+
+The release preserves the original v2.1 dataset and
+historical R1 evaluation.
