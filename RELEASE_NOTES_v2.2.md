@@ -48,6 +48,12 @@ Raw dataset records, derived masked note corpora, private review workbooks, reco
 
 The v2.1 release notes remain available as the historical dataset and evaluation release record: [RELEASE_NOTES_v2.1.md](RELEASE_NOTES_v2.1.md).
 
-## Final release checks
+## Release Integrity
 
-Before tagging v2.2, verify the sanitized package against its public file inventory, confirm the aggregate results and reproducibility instructions match the final manuscript, generate checksums for the included files, and verify that the DataPort and GitHub distribution descriptions remain accurate.
+All 277 public R2 package file checksums were successfully
+verified, including staged Git content and a fresh local
+Git clone.
+
+The original v2.1 dataset remains unchanged and is available
+through IEEE DataPort. GitHub hosts the supporting evaluation
+scripts, documentation, figures, and selected benchmark results.
